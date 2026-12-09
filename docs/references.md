@@ -31,12 +31,14 @@ Use the ID (for example `[R1]`) in the docs. Add new sources at the end. Say wha
 
 Patent PDFs are archived in [sources/](sources/README.md); checksums for the Kodak documents are listed there too.
 
+Z-50-11 is titled "Environmental Information" and refers to Kodak documents J-211 and J-212, according to Reddit user u/CherryVanillaCoke (r/AnalogCommunity, December 2026). Said to be on 125px.com, but not found there yet: see [issue #7](https://github.com/recordsofmickey/os-chrome/issues/7).
+
 Sections of R4 not yet read: Z-50-1 (safety), Z-50-6 (operating), Z-50-7 (maintenance), Z-50-9 (PPMS), Z-50-10 (physical quality).
 
 ## Wanted
 
 - Chemical composition of the K-14M solutions (the manual gives catalogue numbers, not ingredients). Old safety data sheets may list ingredients
-- Z-50-11, missing from the archive
+- Kodak J-211 and J-212, the environmental documents that Z-50-11 points to (see below)
 - Re-exposure printer specifications: lamp, filters, intensity
 - Kodak process manuals for K-12
 - Kodak patents on the selective re-exposure process and the magenta fogging developer
