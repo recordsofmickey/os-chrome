@@ -38,7 +38,7 @@ Sections of R4 not yet read: Z-50-1 (safety), Z-50-6 (operating), Z-50-7 (mainte
 ## Wanted
 
 - Chemical composition of the K-14M solutions (the manual gives catalogue numbers, not ingredients). Old safety data sheets may list ingredients
-- Kodak J-211 and J-212, the environmental documents that Z-50-11 points to (see below)
+- Kodak J-211 and J-212, the environmental documents that Z-50-11 points to (see above)
 - Re-exposure printer specifications: lamp, filters, intensity
 - Kodak process manuals for K-12
 - Kodak patents on the selective re-exposure process and the magenta fogging developer
