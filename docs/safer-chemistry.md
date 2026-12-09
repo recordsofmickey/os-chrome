@@ -53,6 +53,7 @@ Priority: **S7 and S9.** They remove the most dangerous chemicals and the most u
 ### S7: White light instead of chemical fogging
 
 - `[KNOWN]` Patent R7 names white-light re-exposure of the middle layer as an alternative to a chemical fogging agent [R7].
+- `[KNOWN]` Done in practice: a hand-processed Kodachrome 25 roll got usable colour with a flash from about 30 cm on both sides before the magenta developer [R11]. See [prior-work.md](prior-work.md).
 - `[INFERRED]` After full cyan and yellow development, only the green layer still holds undeveloped silver halide, so non-selective light only reaches what's left.
 - `[INFERRED]` The catch: any silver halide left in the red or blue layer also develops in the magenta developer and contaminates the colour. That makes complete re-exposure and development in stations 03 and 04 essential.
 - `[SPECULATIVE]` Kodak likely chose a chemical agent for uniformity on a production line. For a small lab, light is the obvious first try. A third LED station, white or green, with the same closed-loop dose control.

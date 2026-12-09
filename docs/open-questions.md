@@ -19,7 +19,7 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 A full published set of colour developers for coupler-free film is now documented in the [reference process](reference-process-us3658525.md). The questions below are about K-14M itself and about modern, available substitutes.
 
 7. Which colour developing agent for each colour developer? Lead: Kodak patent [R7](references.md).
-8. Which coupler for each colour, and how do you keep it dissolved and stable in a working solution? Lead: [R7](references.md).
+8. Which coupler for each colour, and how do you keep it dissolved and stable in a working solution? Leads: [R7](references.md), and the simple available couplers used in a 2019 hand process ([prior-work.md](prior-work.md)). How close do those get to the original colours?
 9. How fast do the colour developers oxidise or degrade, and what does replenishment look like?
 
 ## Fogging agent

@@ -39,6 +39,7 @@ docs/
   process-control.md       Control strips, densitometry, limits, fault diagnosis
   safety-and-waste.md      Chemical safety, effluent, silver recovery
   safer-chemistry.md       Proposed less hazardous replacements, as open experiments
+  prior-work.md            Earlier hand-processing attempts and revival efforts
   open-questions.md        What nobody has figured out yet
   references.md            Sources
   sources/                 Archived patents, checksums of Kodak documents

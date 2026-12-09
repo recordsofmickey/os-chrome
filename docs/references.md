@@ -22,6 +22,13 @@ Use the ID (for example `[R1]`) in the docs. Add new sources at the end. Say wha
 | R9 | [Kodak CIS-111, *Formulas for Process E-4 Solutions*](https://filmcolors.org/wp-content/uploads/2025/12/Kodak_Formulas-for-Process-E-4-Solutions_CIS-111.pdf) | Manufacturer publication | Published E-4 formulas. Colour developer with CD-3 and tert-butylamine borane (Kodak Reversal Agent RA-1). Different process, but a documented example of a fogging colour developer |
 | R10 | [Photo.net thread "Another home K14"](https://www.photo.net/forums/topic/340680-another-home-k14/) and [Photrio thread "Kodachrome layering and development"](https://www.photrio.com/forum/threads/kodachrome-layering-and-development.141407/) | Forum, partly first-hand | Leads only. Points to R7; claims about rem-jet removal and the yellow filter. Verify before relying on them |
 
+| R11 | [Paweł Pająk, "Kodachrome DIY K14 Test", Flickr, 2019](https://www.flickr.com/photos/doctorspider/48558429727) | First-hand account | Full hand process with formulas, couplers and white-light magenta fogging. See [prior-work.md](prior-work.md) |
+| R12 | [Photrio thread "Reports of (Colour) Kodachrome Home Processing Emerge from Sydney"](https://www.photrio.com/forum/threads/reports-of-colour-kodachrome-home-processing-emerge-from-sydney.88518/) | Forum, first-hand | Stephen Frizza's 2012 colour results |
+| R13 | [The Phoblographer on Kelly-Shane Fuller](https://www.thephoblographer.com/?p=100127) and [blog post, 2017](http://quirkyguywithacamera.blogspot.com/2017/02/kodachrome-2017-in-color.html) | Article, blog | Home colour processing with couplers in the developer |
+| R14 | [RangefinderForum "The Kodachrome Revival Project"](https://rangefinderforum.com/threads/the-kodachrome-revival-project.104427/) | Forum | Revival attempt around 2010 |
+| R15 | [Kodachromia wiki: K-14 Process](https://kodachromia.fandom.com/wiki/K-14_Process) | Fan wiki | Overview; K-Lab page |
+| R16 | [pixls.us: Spectral film simulations from scratch (neochrome)](https://discuss.pixls.us/t/spectral-film-simulations-from-scratch/48209?page=48) | Forum | Digital simulation of the K-14 principle |
+
 Patent PDFs are archived in [sources/](sources/README.md); checksums for the Kodak documents are listed there too.
 
 Sections of R4 not yet read: Z-50-1 (safety), Z-50-6 (operating), Z-50-7 (maintenance), Z-50-9 (PPMS), Z-50-10 (physical quality).
