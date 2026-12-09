@@ -62,6 +62,8 @@ Details: [docs/00-principles.md](docs/00-principles.md)
 
 ## Where to start
 
+**Pick a small task:** the [issues](https://github.com/recordsofmickey/os-chrome/issues) are split into tasks one person can do, from reading a manual section to a one-evening experiment. New here? Start with a [good first issue](https://github.com/recordsofmickey/os-chrome/labels/good%20first%20issue).
+
 - **Chemists:** start with the [reference process](docs/reference-process-us3658525.md), then the [open questions](docs/open-questions.md), especially the colour developers and fogging agent
 - **Engineers:** [machine architecture](docs/machine/architecture.md) and the [first developer station](docs/stations/02-first-developer.md)
 - **Primary source:** Kodak's K-14M manual (Z-50) is archived at [125px.com](https://125px.com/techdocs/kodak/#k-14-process-manual). Times, temperatures and process control in this repo come from it.
