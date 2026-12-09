@@ -21,6 +21,9 @@ The K-14M fogging agent is still unknown. The best documented candidates:
 - `[INFERRED]` A K-14 magenta developer with an amine borane is plausible but **not confirmed**. Other documented fogging agents for colour developers include sodium borohydride and stannous complexes.
 - `[SPECULATIVE]` For a modern process, compare TBAB with the stannous reversal chemistry used in E-6, which is much less toxic, if it can work in the same bath as a colour developer and coupler.
 
+- `[KNOWN]` Patent R7 allows 0 to 2 g/L of a chemical fogging agent in the magenta developer, and R8 gives 10 to 100 mg/L as the preferred range for boron compounds in a colour developer.
+- `[KNOWN]` A full published alternative: fog in a separate potassium borohydride bath (0.10 g/L, 1 minute) before a magenta developer without fogging agent. Full formulas: [reference process](../reference-process-us3658525.md).
+
 **TBAB is highly toxic.** See [safety-and-waste.md](../safety-and-waste.md) before any experiment.
 
 ## Process parameters

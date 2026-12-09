@@ -12,7 +12,7 @@ US patents are public documents, so full copies are kept in [patents/](patents/)
 | [US3246987.pdf](patents/US3246987.pdf) | *Method for elimination of reversal reexposure in processing photographic elements* | [R8](../references.md) |
 | [US4366234.pdf](patents/US4366234.pdf) | *Process for preparing photographic solutions containing hydroquinone monosulphonate* | [R3](../references.md) |
 
-These are scanned images without a text layer.
+These are scanned images without a text layer. OCR text (Tesseract 5, unedited, contains errors) sits next to each PDF as a `.txt` file. Always check numbers against the scan.
 
 ## Not in this repo: Kodak publications
 

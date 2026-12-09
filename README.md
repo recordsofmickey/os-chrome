@@ -33,6 +33,7 @@ docs/
   00-principles.md         How to read and write here (evidence levels)
   01-film-structure.md     What the film looks like, layer by layer
   02-process-sequence.md   Every step, in order, with status
+  reference-process-us3658525.md  Full published formulas for a coupler-free reversal process
   stations/                One file per processing station
   machine/                 The processing machine: transport, control, layout
   process-control.md       Control strips, densitometry, limits, fault diagnosis
@@ -59,7 +60,7 @@ Details: [docs/00-principles.md](docs/00-principles.md)
 
 ## Where to start
 
-- **Chemists:** [open questions](docs/open-questions.md), especially the colour developers and fogging agent
+- **Chemists:** start with the [reference process](docs/reference-process-us3658525.md), then the [open questions](docs/open-questions.md), especially the colour developers and fogging agent
 - **Engineers:** [machine architecture](docs/machine/architecture.md) and the [first developer station](docs/stations/02-first-developer.md)
 - **Primary source:** Kodak's K-14M manual (Z-50) is archived at [125px.com](https://125px.com/techdocs/kodak/#k-14-process-manual). Times, temperatures and process control in this repo come from it.
 - **People with old process manuals or lab experience:** please add sources to [references](docs/references.md). First-hand knowledge from former K-14 lab staff is the most valuable thing this project can get.

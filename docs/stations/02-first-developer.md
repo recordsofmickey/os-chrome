@@ -19,7 +19,9 @@ The exact historical formula has not been found in public sources yet. The K-14M
 - Replenisher: Parts A and B, plus a Part C whose rate depends on the film (different for Kodachrome 64 and 200) [R4-5].
 - `[INFERRED]` Part C is probably a film-specific adjustment, for example of restrainer or silver solvent, to match each emulsion's speed. Unconfirmed.
 
-Starting point for a reconstruction: the E-6 first developer, which does the same job in another reversal process.
+A complete published first developer for coupler-free film is in Kodak patent R7: an MQ developer with sulfite, carbonate, bromide, iodide, thiocyanate and hydroquinone monosulfonate. See the [reference process](../reference-process-us3658525.md).
+
+Another starting point for a reconstruction: the E-6 first developer, which does the same job in another reversal process.
 
 | Component | Role | Starting range | Evidence |
 |---|---|---|---|

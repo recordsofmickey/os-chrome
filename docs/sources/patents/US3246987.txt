@@ -1,0 +1,706 @@
+Patent Office
+
+l
+3,246,987
+
+MEEROD FOR ELIMINATION OF REVERSAL RE.
+
+EAPOSURE IN PROCESSING PHOTOGRAPHIC
+HLEMENTS
+Wesley T. Hanson, Jr., and Howard W. Vogt, Rochester,
+N.Y., assignors to Eastman Kodak Company, Roch-
+ester, N.Y., a corporation of New Jersey
+No Drawing, Filed July 11, 1962, Ser. No. 209,263
+9 Claims. (Cl. 96—59)
+
+This invention relates to an improved method of photo-
+graphic processing, and more particularly, to the reversal
+processing of photographic silver halide emulsions.
+
+it is known that in the processing of photographic
+silver halide emulsions of color films, the exposed emul-
+sions can be subjected to a first (negative) developer
+which is a conventional black-and-white developer, fol-
+lowed by reversal re-exposure and subsequent color de-
+velopment.
+
+Elimination of the reversal re-exposure step in process-
+ing photographic silver halide emulsions is a desirable
+improvement, particularly for multilayer color elements.
+Certain nucleating agents that have been used in alkaline
+solutions after the first development and before the color
+development in place of the reversal re-exposure step
+have not been as stable as desired at the pH’s required in
+the color developer for certain photographic color ele-
+ments that contain incorporated color-forming couplers
+in the silver halide emulsion layers.
+
+It is, therefore, an object of our invention to provide
+nucieating agents which have gocd stability in aqueous
+processing solutions at pH’s from 2 to 14.
+
+Another object is to provide an improved nucleating
+bath for use in place of reversal re-exposure.
+
+Another object is to provide a stable reversal color de-
+veloper solution containing our nucleating agent which
+nucicates unexposed silver halide and then immediately
+color develops the nucleated silver halide to produce the
+corresponding color images.
+
+These and still other objects which will become ap-
+parent from the following specification and claims are
+acomplished by use of our invention.
+
+Acording to the method of our invention, the reversal
+re-exposure for the reversal processing of photographic
+color reproductions is eliminated by treating the pho-
+tographic silver halide emulsion after a first (negative)
+development with an aqueous solution of a boron com-
+pound which has at least one and not more than three
+hydrogen to boron bends. These boron compounds in-
+clude the boranes and the borazines. In one embodiment
+of our invention, these boron compounds are used as
+nucleating agents in an aqueous nucleating bath after the
+negative development and before the color development.
+In another embodiment of our invention, these boron
+compounds are used as nucleating agents in the color de-
+veloper solution so that no separate nucleating bath is
+required. In the process of nucleating the negatively de-
+veloped photographic element, the previously unexposed
+and undeveloped silver halide grains are nucleated, that is,
+rendered developable upon contact with a color develop-
+ing agent without being exposed to light. In the process
+of nucleation, no appreciable silver image is produced
+in the silver halide emulsion layers. However, as soon
+as the silver halide is nucleated, it is developable upon
+contact with the color developer to produce a silver and
+a color image. Thus, when the nucleating agent is in-
+corporated in the color developer, a silver and a color
+image forms rapidly upon nucleation.
+
+Included among the boron compounds used to advan-
+tage as nucleating agents are those of the formula:
+
+(I) ZBH,
+
+in which Z represents ammonia, an amine, such as an
+
+alkylamine, for example, methylamine, dimethylamine,
+
+D
+
+10
+
+15
+
+20
+
+25
+
+30
+
+40)
+
+45)
+
+60
+
+65
+
+70
+
+3,246,987
+Patented Apr. 19, 1966
+
+db
+
+trimethylamine, ethylamine, ethanolamine, diethylamine,
+triethylamine, diethanolamine, propylamine, 3-hydroxy-
+propylamine, dipropylamine, tripropylamine, primary-bu-
+tylarnine, secondary-butylamine, tertiary-butylamine, pri-
+mary-amylamine, secondary-amylamine, tertiary-amyl-
+amine, etc., a polyamine, for example, ethylenediamine,
+2-aminoethylamine borane, etc., an aromatic amine, for
+example, aniline, etc., a cyclic amine, for example, pyri-
+dine, 2,6-lutidine, 3,4-lutidine, 2,4-lutidine, 2-ethylpyri-
+dine, 2,4-diethylpyridine, 2,6-diethylpyridine, 3,4-diethyl-
+pyridine, 2-propylpyridine, 4-propylpyridine, 3-propylpyr-
+idine, etc., a hydrazine borane, a phosphine, such as an
+alkylphosphine, for example, methylphosphine, dimethy!-
+phosphine, trimethylphosphine, ethylphosphine, diethyl-
+phosphine, triethylphosphine, propylphosphine, dipropyl-
+phosphine, tripropylphosphine, primary-butylphosphine,
+secondary-butylphosphine, etc., an aryl phosphine, for ex-
+ample, phenylphosphine, etc., an arsine, such as an alkyl-
+arsine, for example, methylarsine, dimethylarsine, tri-
+methylarsine, propylarsine, primary-butylarsine, second-
+ary-butylarsine, amylarsine, etc., an arylarsine; for ex-
+ample, phenylarsine, etc., a stibine, such as an alkylstibine,
+for example, methylstibine, dimethylstibine, trimethyl-
+stibene, ethylstibine, diethylstibine, triethylstibine, propyl-
+stibine, primary-butylstibine, secondary-butylstibine, ter-
+tiary-butylstibine, etc., an arylstibine, for example, pheny]l-
+stibine, and nucleating agents of the formula: |
+
+(IT)
+
+H oe
+wherein R, R’ and R” each represent a hydrogen atom, a
+halogen atom, such as chlorine, bromine, fluorine, iodine,
+an alkyl group, such as methyl, ethyl, propyl, etc., an
+alkoxy group, such as methoxy, ethoxy, propoxy, etc.
+Included among the boron compound nucleating agents
+of the invention are the following typical examples which
+
+are illustrative and not intended to limit the invention:
+
+AMINE BORANES
+
+Trimethylamine borane
+Piethylamine borane
+Triethylamine borane
+Tert.-butylamine borane
+Pyridine borane
+2,6-lutidine borane
+
+POLYAMINE BORANES
+
+Ethylenediamine diborane
+Hydrazine diborane
+
+PHOSPHINE BORANE
+Dimethylphosphine borane
+ARSINE BORANE
+Dimethylarsine borane
+| STEBINE BORANE
+Dimethylstibine borane
+
+BORAZINES
+Borazine
+N,N’,N’’-trimethyl borazine
+N,N’,N’-trimethoxy borazine
+
+These compounds and their preparations have been
+described in the literature. For example, the monograph,
+“Borax to Boranes,” edited by T. Wartik, and Heinrich
+Noth Hassobeyer, Berichte, vol. 93, pages 928-38 and
+1078~83 (1960), describe the aliphatic amine boranes.
+3,246,987
+
+2
+
+The pyrindine and lutidine boranes are commercially
+available from the Callery Chemical Company, in Pitts-
+burgh, Pennsylvania.
+
+The phosphine boranes, the arsine boranes and stibine
+boranes are described in Miller et al. U.S. Patent 2,999,-
+864, issued September 12, 1961.
+
+The borazines are synthesized by condensation of di-
+borane with the appropriate nitrogen compound. For
+example, borazine is made by condensing diborane with
+ammonia. N,N’,N’’-trialkyl borazine is produced by
+condensing diborane with the corresponding N-alkyl
+amine. An N,N’-dialkyl borazine is produced by con-
+densing diborane with a mixture of ammonia and the
+appropriate N-alkylamine.
+
+In the reversal processing of multilayer, multicolor
+photographic elements, the first developer forms a nega-
+tive black-and-white image. -Photographic elements of
+the multilayer, multicolor type which do not contain
+color-forming couplers in the silver halide emulsion layers
+then are given a selective reveral re-exposure of one silver
+halide emulsion Jayer at a time followed by color devel-
+opment of the reversal exposed layer with a color devel-
+oper containing a color-forming coupler which reacts
+with the oxidized p-phenylenediamine type developer to
+form the appropriate dye image corresponding to the
+positive silver image formed. After selective reversal
+re-exposure and color development of one layer, a second
+layer is selectively reversal re-exposed and color devel-
+oped, then the third layer is selectively reversal re-exposed
+and color developed. The silver images and remaining
+silver halide are then removed by bleaching and fixing
+to leave the three dye images. The nucleating agents of
+our invention are used to advantage to eliminate the
+reversal re-exposure required for the last color develop-
+ment step. For this purpose, the nucleating agents are
+either used in a nucleating bath to which the film Is con-
+tacted after the second layer is color developed and be-
+fore the third layer is color developed or alternatively,
+the nucleating agent is incorporated in the color developer
+used to develop the third layer.
+
+Particularly useful color films for reversal processing
+according to the method of our invention are films com-
+prising a conventional support, such as cellulose esters,
+lass, polyester film, polyvinyl acetal film, polycarbonate
+film, etc., having coated thereon at least two silver halide
+layers which have been sensitized to particular regions of
+the spectrum. ‘These emulsions have incorporated there-
+in the color-forming components or couplers, which com-
+bine with the oxidation products of the photographic
+color developers, to produce thé desired color images.
+For example, a typical color film, useful in practicing our
+invention comprises a support having coated thereon a
+red-sensitized photographic silver halide emulsion having
+incorporated therein a coupler for the cyan image (e.g.,
+a phenolic coupler), a green-sensitized photographic silver
+halide emulsion having incorporated therein a coupler for
+the magenta image (e.g., pyrazolone coupler), and a blue-
+sensitized photographic silver halide emulsion containing
+a coupler for the yellow image (e.g., a coupler contain-
+ing an open-chain ketomethylene group). The photo-
+graphic element can also contain conventional interlayers
+and filter layers, such as a yellow filter layer beneath the
+blue-sensitized emulsion to prevent exposure by blue light
+to either the red- or green-sensitized emulsion. Photo-
+graphic color films @f the above-described type can be
+processed by a technique requiring fewer steps than the
+processing of color films of the multilayer, multicolor
+type mentioned above. For the processing of the emul-
+sions having coupler compounds incorporated therein, it
+is only necessary to treat the exposed color film with the
+usual type of black-and-white developer for producing a
+negative silver image, followed by treatment with the aque-
+ous nucleating solution and followed by conventional
+color developer or alternatively, followed by treatment
+
+ny |
+
+10
+
+20
+
+25
+
+3)
+
+So
+
+40)
+
+O0
+
+DO
+
+60
+
+65
+
+70
+
+a
+
+with the color developer to which has been added one of
+our nucleating agents.
+
+Our nucleating baths in their simplest form comprise
+an aqueous solution of the boron compound nucleating
+agent. The pH of the solution is conveniently adjusted
+by adding a suitable alkaline material, such as sodium
+hydroxide, sodium carbonate, etc., or a suitable acidic
+material, such as acetic acid. Our nucleating agents are
+stable in aqueous solution at pH’s as low as 3 and are
+thus useful in the range from 3 to 13, the particular level
+chosen depending upon the sensitometric results desired..
+The nucleating agents can be used to advantage at con-
+centrations above 1 mg. per liter. Usually they are used:
+in the range from 1 to 1,000 mg. per liter. The preferred:
+concentration is from about 100 to 400 mg. per liter.
+
+Similarly, color developers containing at least 1 mg..
+per liter of one of our boron compound nucleating agents:
+are used to advantage. Usually, they are used in the
+range from 1 to 100 mg. per liter, with the preferred con-
+centration from about 10 to 100 mg. per liter. Such
+color developers may be of the type used to develop
+Kodachrome film (that is, the developer contains the
+color-forming coupler) or of the type color developer
+used to process coupler incorporated silver halide emul-
+sion layers.
+
+The following typical examples will further illustrate
+the nucleating step or combined nucleating and color
+development step of our invention. ,
+
+Example I
+
+A photographic multilayer color element containing
+three differentially sensitized photographic silver halide
+emulsion layers, having color-forming couplers incor-
+porated therein, was exposed to a step wedge in a sensi-
+tometer. The exposed color film was then developed in
+a developer having the following composition:
+
+Sodium hexametaphosphate, g, ---------------- 2.0
+N-methyl-p-aminophenol sulfate, g. ------------ 6.0
+Sodium sulfite, anhydrous, g. -._-_---.---------- 50.0
+
+Hydroquinone, g. --.-----------.-------~----- 6.0
+Sodium carbonate, monohydrate, g. -.-.-------- 35.0
+Potassium bromide, g. ...----..---.----+.~.-~--- . 2.0
+Sodium thiocyanate, g. ~-----.----..---------- 1.5
+0.5% solution of 6-benzimidazole nitrate, cc. ---. 12.0
+0.1% solution of potassium iodide, cc. ------....~ 10.0
+
+Water to make 1.0 liter.
+
+The element was then washed with water and treated in
+a hardening bath having the composition:
+
+Potassium chrome alum crystals _-.--...--------
+Water to make 1.0 liter.
+
+The element was then treated for 1 minute in a nucleat-
+ing bath having the composition:
+
+G.
+Sodium hexametaphosphate  ~-----------..------ 1.0
+Sodium hydroxide ---_--.--------.----.---..---- 1.5
+Tert.-butylamine borane  ~.----...-_-----~---~---- 0.4
+
+Water to make 1.0 liter.
+
+The element was then treated in a color developer hav-
+ing the following composition:
+
+Benzyl alcohol, cc. ----_-___.-.------------- 6.0
+Sodium hexametaphosphate, g, ~-..-------~~-- 2.0
+Sodium sulfite, anhydrous, g. --.----.....----- 5.0
+Trisodium phosphate, g. -...---.--------.-—-- 40.0
+Potassium bromide, g. ...-..-----_-_--.---.-- 0.25
+0.1% solution of potassium iodide, cc, _._.-__- 10.0
+sodium hydroxide, 9g. --- ~~~ ee 6.5
+
+Color developer,* g. ------ 11.33
+Ethylenediamine sulfate, g. ...-- ~~~. eo 7.8
+Citrazinic acid, g. 11-2. ~~~ ee 1.5
+Water to make 1.0 liter.
+
+* 4-amino - N - ethyl - N - (8-methanesulfonamidoethy]) -m-
+toluidine sesquisulfate monohydrate. yl)-m
+3,246,987
+
+P
+
+The element was then washed thoroughly with water and
+treated in a clearing and fixing bath having the following
+composition:
+
+. G.
+Sodium thiosulfate _....___... 150.0
+Sodium bisulfite .--..... 0 20.0
+
+Water to make 1.90 liter.
+
+The element was then treated in a bleach bath having the
+following composition:
+
+G.
+Potassium dichromate 5.0
+Potasstum ferricyanide  ~-..-...-____________. . 70.
+Potasstum bromide ~~... ~~~ 20.0
+Water to make 1.0 liter.
+
+The element was again washed and treated once again
+with the clearing and fixing bath identified above. The
+element was again washed and treated in a stabilizing
+bath having the following composition:
+
+Formaldehyde (37% by weight), cc. _-_--_.....__- 7.0
+Dispersing agent,** gg. ow 0.5
+Water to make 1.0 liter. |
+
+** Such as Triton—X 100, fe, an alkylaryl polyether alco-
+hol (octyiphenoxy polyethoxy ethanol).
+
+Another piece of the same multilayer color element
+was given the same exposure and process as described
+above except that the usual white light reversal re-ex-
+posure was used in place of the nucleating bath of our
+invention. :
+
+still another piece of the same multilayer color ele-
+ment was given the same exposure and process except
+that no nucleating bath or reversal re-exposure was used.
+
+A. comparison of the processed elements showed that
+the element given our mucleating bath treatment had
+sensitometric quality comparable to the element given
+the reversal re-exposure. The element that received
+neither treatment with the nucleating bath or reversal
+re-exposure during the processing was unsatisfactory.
+
+Example 2
+
+Photographic multilayer color elements such as were
+used in Example 1 were exposed and processed using
+the nucleating bath in place of reversal re-exposure but
+substituting for the tert.-butylamine borane, trimethyl-
+amine borane, diethylamine borane, triethylamine borane,
+pyridine borane, and 2,6-lutidine borane.
+
+The processed elements showed that each of these
+nucleating baths gave good sensitometric results,
+
+Example 3
+
+Photographic multilayer color elements such as were
+described in Example 1 were exposed to a step wedge
+in a sensitometer in the usual way. These were processed
+as described in Example 1 with the following exceptions,
+the boron compound nucleating agent was added to the
+color developer solution to give a concentration of 0.10
+gram per liter, no separate nucleating bath was used
+(nor was reversal re-exposure used). Good sensitometric
+results were obtained by processing color elements
+through processes in which trimethylamine borane, di-
+ethylamine borane, triethylamine borane, tert.-butylamine
+borane, pyridine borane and 2,6-lutidine borane were
+used as the nucleating agent in the color developer. AI-
+though the pH of these developers was at 11.60 and
+lower, the boron compounds showed no evidences of
+decomposition.
+
+Similarly, other boranes of our invention, such as the
+phosphine, arsine, and stibine boranes, etc., and the
+borazines and substituted borazines of our invention can
+be used to advantage.
+
+Color development, as described in the above ex-
+amples, can be carried out using any of the well known
+color-forming developers which are capable of coupling
+with the color-forming components or couplers. Particu-
+
+10
+
+15
+
+20
+
+2d
+
+30
+
+a 6
+larly useful color-forming developérs ate the phenylene-
+diamines and substituted derivatives thereof. Typical
+of such color-forming developers are the sulfonamido-
+substituted p-phenylenediamines disclosed in Weissberger
+U.S. Patent 2,548,574, issued April 10, 1951, the sub-
+stituted p-phenylenediamines disclosed in Weissberger
+et al. U.S. Patents 2,552,240-2, issued May 8, 1951, and
+the substituted p-phenylenediamines disclosed in Weiss-
+berger et al. U.S. Patent 2,566,271, issued August 28,
+1951. Other phenylenediamine color-forming developers
+can be employed to like advantage in the process of our
+invention.
+
+Similarly, our nucleating agents are used in processes
+for multilayer, multicolor type films. They are also
+used in black-and-white reversal processes in aqueous
+nucleating baths to eliminate the need for reversal re-
+exposure. In a black-and-white process, the negative
+development is followed by a water wash, a bleach, clear-
+ing bath, water wash, aqueous nucleating bath and posi-
+tive development.
+
+Our nucleating agents are valuable for use in nucleat-
+ing baths or directly in color developers used in process-
+ing multilayer color photographic elements, since their
+use eliminates the need for reversal re-exposure. Our
+nucleating agents are especially valuable in processing
+color photographic elements which contain the color-
+forming couplers in the emulsion layers because they are
+stable in aqueous solutions at much lower pH’s than are
+some of the prior art nucleating agents. Some of the
+prior art nucleating agents when used at pH levels where
+they are stable, have a strong tendency to produce un-
+desirable stains in the processed elements. Color pho-
+tographic elements processed by our reversal process
+have good sensitometric characteristics.
+
+The invention has been described in detail with particu-
+Jar reference to preferred embodiments thereof but it
+will be understood that variations and modifications can
+
+be effected within the spirit and scope of the invention
+
+40
+
+AS)
+
+a0
+
+60
+
+70
+
+T5
+
+as described hereinabove and as defined in the appended
+claims.
+
+We claim:
+
+I. In a method of producing a photographic color re-
+production comprising exposing to a colored image a
+photographic element containing at least two photo-
+graphic silver halide emulsion layers which have been
+differentially sensitized to different spectral regions, de-
+veloping said photographic element to a negative black-
+and-white image by treatment with a photographic black-
+and-white developer, contacting said photographic ele-
+ment with a nucleating agent for sufficient time to nu-
+cleate previously unexposed silver halide and render
+it developable to a visible image upon contact with a
+second developer, and developing said photographic ele-
+ment in a photographic color developer solution in the
+presence of a color-forming compound which couples
+with the oxidation products of said photographic color
+developer to produce a colored image, the step compris-
+ing nucleating said previously unexposed silver halide
+by contacting said photographic element with an aqueous
+solution of a boron compound nucleating agent selected
+from those having the formula:
+
+(TZ) ABH,
+
+wherein Z represents a member selected from the class
+consisting of ammonia, an amine, an ethylenediamine
+borane, a hydrazine borane, a phosphine, an arsine, and
+a stibine, and the formula:
+
+(II) R
+
+|
+f aN
+a? i,
+R’—N N—R’
+3,246,987
+
+ag
+
+é
+wherein R, R’, and R” each represent a member selected.
+from the class consisting of the hydrogen atom, a halo-
+gen atom, an alkyl group, and an alkoxy group, said.
+aqueous solution having a pH in the range from about
+2 to 14, and containing at least 1 mg. of said boron
+compound per liter of solution.
+
+2. In a method of reproducing a photographic color
+reproduction comprising exposing to a colored image a
+photographic element comprising a support having.
+coated thereon three photographic silver halide emulsion.
+
+layers, one of said layers being sensitive to the red region
+
+of the spectrum and having dispersed therein a cyan-
+image-forming coupler, one of said layers being sensi-
+tive to the green region of the spectrum and containing
+a magenta-image-forming coupler, and a third one of
+said layers being sensitive to the blue region of the spec-
+trum and containing a yellow-image-forming coupler,
+developing said photographic element in a photographic
+black-and-white developer to produce a negative image,
+contacting said photographic element with a nucleating
+agent for a sufficient time to nucleate the previously un-
+exposed silver halide and render it developable to a Visi-
+ble image by developing said element in a photographic
+phenylenediamine color developer to produce colored.
+images bearing a complementary relationship to the
+color in the original being reproduced, contacting said
+photographic element with a photographic clearing and
+fixing bath, contacting said element with an oxidizing
+bath to remove residual silver salts from said photo-
+eraphic silver halide emulsion layers, the step of nu-
+cleating said previously unexposed silver halide by con-
+tacting said photographic element with an aqueous solu-
+tion of a boron compound nucleating agent selected from
+those having the formula:
+
+(I) ZBH3
+
+wherein Z represents a member selected from the class
+consisting of ammonia, an amine, an ethylenediamine
+borane, a hydrazine borane, a phosphine, an arsine, and
+
+a stibine, and the formula:
+(IT) R
+/ aN
+H—B B-H
+R’—N N—R’
+eed
+
+10
+
+15
+
+20
+
+29
+
+30
+
+3o
+
+40
+
+45
+
+&
+wherein R, R’, and R” each represent a member selected
+from the class consisting of the hydrogen atom, a halo-
+gen atom, an alkyl group, and an alkoxy group, said
+aqueous solution having a pH in the range from about 2
+to 14, and containing at Jeast 1 mg. of said boron com-
+pound per liter of solution.
+
+3. A photographic reversal process of claim 2 in which
+the step of nucleating the photographic element is accom-
+plished by treating said element with the aqueous solu-
+tion of the boron compound nucleating agent before
+contacting said film with the photographic color de-
+veloper solution.
+
+4. A photographic reversalprocess of claim 2 in which
+the step of nucleating and color developing the photo-
+graphic element is accomplished by treating said ele-
+ment in the photographic color developer to which has
+been added at least 1 mg. of the boron compound nucleat-
+ing agent per liter of said developer
+
+5. A photographic reversal process of claim 2 in which
+the boron compound nucleating agent is tert-butylamine
+borane.
+
+6. A photographic reversal process of claim 2 in which
+the boron compound nucleating agent is pyridine borane.
+
+7. A photographic reversal process of claim 2 in which
+the boron compound nucleating agent is :2;6-lutidine
+borane.
+
+8. A photographic reversal process of claim 2 in which
+the boron compound nucleating agent is dimethylamine
+borane.
+
+9, A photographic reversal process of claim 2 in which
+the boron compound nucleating agent is triethylamine
+borane.
+
+References Cited by the Examiner
+UNITED STATES PATENTS
+
+2,150,704 3/1939 Ville woolen .K 96—59
+2,159,466 5/1939 Wilmanns et al. _-_____ 96—59
+2,588,982 3/1952 Ives ~-__-_-_.--_-_ 96—94
+2,984,567 5/1961 Henn et al. .__.__-____ 96—59
+2,999,864 9/1961 Miller et al. _..--__~ 260—240
+
+NORMAN G. TORCHIN, Primary Examiner.

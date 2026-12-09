@@ -29,7 +29,9 @@ K-14M formulas are unknown. Closest documented source: a Kodak patent on colour 
 - `[KNOWN]` Solvents and additives to keep couplers dissolved, such as hexylene glycol and polyoxyethylene; pH range 10 to 14 [R7].
 - `[INFERRED]` That this patent describes Kodachrome chemistry comes from a forum post [R10], not from the patent. Treat as a strong lead.
 
-Key unknowns: exact agent and coupler, concentrations, and how to keep the coupler stable in a working solution.
+- `[KNOWN]` Patent R7 gives a complete cyan developer for coupler-free film, including a named naphthol cyan coupler at 1.65 g/L. See the [reference process](../reference-process-us3658525.md).
+
+Key unknowns: the exact K-14M agent and coupler, and how the published formula behaves at 37.8 °C.
 
 - `[KNOWN]` Aeration of the cyan developer causes high red density in the yellow and magenta patches and in D-min [R4-8]. Keep air out: no leaky pumps, weirs high enough.
 
