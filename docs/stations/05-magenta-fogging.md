@@ -1,12 +1,15 @@
 # Station 05: Magenta developer with fogging agent
 
-Status: **stub**. Steps 10 and 11 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Steps 11 and 12 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 
 Develop the remaining silver halide, which by now is only in the middle (green) layer, into magenta dye.
 
 - `[KNOWN]` The magenta developer contains a chemical fogging agent that makes the remaining silver halide developable, plus a magenta coupler that forms insoluble magenta dye [R1].
+- `[KNOWN]` The manual describes it as a reversal agent that nucleates the remaining silver halide [R4-3].
+- `[KNOWN]` Magenta developer: 4:00 at 37.8 ±0.06 °C, the longest developer step. Replenishment 86.5 mL/ft² [R4-5].
+- `[KNOWN]` The wash after the magenta developer is called the most critical wash in the process [R4-3].
 - `[INFERRED]` No light re-exposure is used because the middle layer can't be reached selectively from either side.
 
 ## Chemistry

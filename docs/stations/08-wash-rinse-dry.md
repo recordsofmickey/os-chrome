@@ -1,6 +1,6 @@
 # Station 08: Wash, rinse and dry
 
-Status: **stub**. Steps 15 to 17 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Steps 16 to 18 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 

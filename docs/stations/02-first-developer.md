@@ -1,18 +1,25 @@
 # Station 02: First developer
 
-Status: **draft**. Steps 2 and 3 of the [process sequence](../02-process-sequence.md).
+Status: **draft**. Steps 3 and 4 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 
 Develop every exposed silver halide crystal in all three layers into metallic silver, producing a black-and-white negative. The silver halide that is *not* developed here becomes the positive image later, so this step sets speed, density and contrast for the whole picture.
 
-- `[KNOWN]` Uses a PQ (phenidone/hydroquinone) developer [R1].
+- `[KNOWN]` Uses a PQ (phenidone/hydroquinone) developer [R1] [R4-3].
+- `[KNOWN]` Forms three negative silver images, one per layer [R4-3].
 - `[KNOWN]` The yellow filter layer becomes opaque during this step [R1].
 - `[INFERRED]` Errors here show up as overall density and contrast errors in all three colours at once. Errors in the later colour steps show up as colour casts instead.
 
 ## Chemistry
 
-The exact historical formula has not been found in public sources yet. Starting point: the E-6 first developer, which does the same job in another reversal process.
+The exact historical formula has not been found in public sources yet. The K-14M manual only gives catalogue numbers `[KNOWN]` [R4-4]:
+
+- Tank solution: Part A + Part B in equal amounts. No Part C in the tank.
+- Replenisher: Parts A and B, plus a Part C whose rate depends on the film (different for Kodachrome 64 and 200) [R4-5].
+- `[INFERRED]` Part C is probably a film-specific adjustment, for example of restrainer or silver solvent, to match each emulsion's speed. Unconfirmed.
+
+Starting point for a reconstruction: the E-6 first developer, which does the same job in another reversal process.
 
 | Component | Role | Starting range | Evidence |
 |---|---|---|---|
@@ -30,19 +37,24 @@ The exact historical formula has not been found in public sources yet. Starting 
 
 | Parameter | Value | Evidence |
 |---|---|---|
-| Temperature | to be determined; hold to ±0.1 °C | `[SPECULATIVE]` tolerance |
-| Time | ~3 min as a starting guess | `[SPECULATIVE]` |
-| Agitation | Recirculating, nozzles aimed at emulsion side | `[SPECULATIVE]` |
-| Stop | Wash (step 3) | `[KNOWN]` [R1] |
+| Temperature | 37.2 °C ±0.03 (99.0 °F ±0.05) | `[KNOWN]` [R4-5] |
+| Time | 2:00 | `[KNOWN]` [R4-5] |
+| Agitation | High-velocity impingement | `[KNOWN]` [R4-2] |
+| Wash after | 1:00 at 29 ±1 °C, 1.4 L/min | `[KNOWN]` [R4-5] |
+| Replenishment | Part A 38.7 mL/ft², Part B 58.0 mL/ft², Part C 3.72 (K-64) or 4.98 (K-200) mL/ft² | `[KNOWN]` [R4-5] |
+
+The ±0.03 °C tolerance is the tightest of the whole process, tighter than the colour developers (±0.06 °C). `[INFERRED]` This confirms the first developer sets the density of all three layers and is the most sensitive step.
 
 ## Hardware (small-batch machine)
 
-All `[SPECULATIVE]`, sized for the machine in [architecture.md](../machine/architecture.md):
+Reference, K-LAB `[KNOWN]` [R4-2] [R4-5]: developer tanks hold 17.5 to 18.5 L, tube-within-a-tube design, chiller-controlled temperature, high-velocity impingement agitation, line speed 2.0 m/min.
 
-- Rack tank with about 3 m of film path. At 1 m/min line speed, path length *is* development time, so time can't drift.
-- Tank volume on the order of 15 to 25 L.
-- Inline heater, plate heat exchanger for cooling, PT100 sensor, PID control.
-- Recirculation pump, 10 to 20 L/min, through a 10 µm filter.
+Proposal, `[SPECULATIVE]` unless tagged:
+
+- Rack tank with 4 m of film path. `[INFERRED]` At 2.0 m/min that gives the 2:00 development time; path length *is* development time, so time can't drift.
+- Tank volume around 18 L, as on the K-LAB.
+- Inline heater plus chiller, PT100 or better sensor, PID control. Holding ±0.03 °C needs a well-insulated tank, strong circulation and a calibrated reference thermometer.
+- Impingement nozzles aimed at the emulsion side, fed by a recirculation pump through a 10 µm filter.
 - Floating lid or nitrogen blanket to slow oxidation.
 - Replenishment pump, dosing a fixed volume per metre of film.
 - Level sensor, overflow to waste.
@@ -72,6 +84,6 @@ See [safety-and-waste.md](../safety-and-waste.md). In short: hydroquinone is har
 
 ## Open questions
 
-- Historical formula, time and temperature. Process manuals or former lab staff may have these.
+- Historical formula of Parts A, B and C. Old safety data sheets may list ingredients.
 - How opaque the filter layer gets, and whether that depends on first developer strength.
 - How much bromide builds up per metre of film, to set the replenishment rate.

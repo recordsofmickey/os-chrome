@@ -1,6 +1,6 @@
 # Station 03: Red re-exposure and cyan developer
 
-Status: **stub**. Steps 4 to 6 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Steps 5 to 7 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 
@@ -11,6 +11,8 @@ Make the remaining (undeveloped) silver halide in the bottom, red-sensitive laye
 
 ## Re-exposure
 
+- `[KNOWN]` Printed through the base with a red glass filter. All red-layer silver halide must be exposed without exposing the blue and green layers. Some green-sensitive layers have slight red sensitivity, so red intensity must be accurately controlled [R4-3].
+- `[KNOWN]` Cyan developer: 2:00 at 37.8 ±0.06 °C, then wash 2:00 at 38 ±1 °C. Replenishment 92.1 mL/ft² [R4-5].
 - `[SPECULATIVE]` Narrowband red LED array, around 650 nm, across the full film width, on the base side.
 - `[SPECULATIVE]` Photodiode feedback to hold dose constant; dose tied to line speed.
 - `[INFERRED]` Dose must be high enough to fully fog the red layer, while wavelength must stay outside the sensitivity of the other two layers.

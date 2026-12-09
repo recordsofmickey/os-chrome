@@ -35,7 +35,8 @@ Out of scope (for now):
 
 These are working assumptions, open to change via an issue:
 
-- `[SPECULATIVE]` Target scale is a small lab: 50 to 200 rolls of 35 mm per day.
+- `[SPECULATIVE]` Target scale is a small lab: 50 to 200 rolls of 35 mm per day. For reference, the Kodak K-LAB averaged 40 rolls of 135-36 a day [R4-5].
+- `[SPECULATIVE]` Start from the K-14M times and temperatures [R4-5] and only deviate with a reason.
 - `[SPECULATIVE]` Continuous strip transport, not reels or dip-and-dunk. Re-exposure needs a uniformly moving strip.
 - `[SPECULATIVE]` Narrowband LEDs with feedback replace the historical re-exposure lamps.
 - `[SPECULATIVE]` Ferric EDTA type bleach, not ferricyanide, for environmental reasons.

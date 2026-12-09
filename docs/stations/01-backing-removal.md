@@ -1,6 +1,6 @@
 # Station 01: Backing removal
 
-Status: **stub**. Step 1 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Steps 1 and 2 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 

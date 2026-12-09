@@ -1,6 +1,6 @@
 # Station 07: Fix
 
-Status: **stub**. Step 14 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Step 15 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 

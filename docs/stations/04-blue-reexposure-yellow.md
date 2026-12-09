@@ -1,6 +1,6 @@
 # Station 04: Blue re-exposure and yellow developer
 
-Status: **stub**. Steps 7 to 9 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Steps 8 to 10 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 
@@ -12,6 +12,8 @@ Make the remaining silver halide in the top, blue-sensitive layer developable, t
 
 ## Re-exposure
 
+- `[KNOWN]` Printed through the emulsion surface with a blue glass filter. Too much light gives unwanted yellow dye in the magenta layer; too little leaves yellow-layer silver halide unexposed. Optimum intensity must be set and controlled per printer [R4-3].
+- `[KNOWN]` Yellow developer: 3:00 at 37.8 ±0.06 °C, then wash 2:00 at 38 ±1 °C. Two-part solution; replenishment 44.3 mL/ft² of each part [R4-4] [R4-5].
 - `[SPECULATIVE]` Narrowband blue LED array, around 450 nm, emulsion side only, with baffles against light reaching the base side.
 - `[SPECULATIVE]` Photodiode feedback, dose tied to line speed.
 

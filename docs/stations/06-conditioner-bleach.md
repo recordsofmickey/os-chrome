@@ -1,6 +1,6 @@
 # Station 06: Conditioner and bleach
 
-Status: **stub**. Steps 12 and 13 of the [process sequence](../02-process-sequence.md).
+Status: **stub**. Steps 13 and 14 of the [process sequence](../02-process-sequence.md).
 
 ## Purpose
 

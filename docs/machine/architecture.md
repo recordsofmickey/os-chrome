@@ -2,6 +2,21 @@
 
 Status: **draft**. Everything on this page is `[SPECULATIVE]` unless tagged otherwise.
 
+## Reference: the Kodak K-LAB
+
+The last generation of K-14M processing ran on the compact K-LAB, which is close to what this project aims for. All `[KNOWN]` [R4-2] [R4-5]:
+
+- Continuous-feed, floor-standing machine that runs in white light. It must stand in a room that can be darkened quickly, and it fits through a 32-inch (81 cm) doorway.
+- Film is spliced onto a leader, loaded from a feed magazine, and taken up on a 400 ft reel at the exit.
+- Transport speed 2.0 m/min ±2%, demand drive with a centre pacer, film tension 0.5 to 1.0 lb.
+- Six wet sections plus rem-jet tanks; developer tanks of 17.5 to 18.5 L; chiller for developer temperatures; air regenerates the bleach.
+- High-velocity impingement agitation in the developers.
+- Two re-exposure printers with red and blue glass filters, computer controlled.
+- Dryer at 41 ±3 °C.
+- Push and pull from −1½ to +3 stops.
+- Designed for at least one tank turnover every 2 weeks; average throughput 40 rolls of 135-36 per day. About 315 rolls of 135-36 in 4 hours of running.
+- Host computer, processor, replenisher rack and splicer as separate units. From standby to processing takes about 2 minutes; from sleep to standby 30 to 45 minutes.
+
 ## Target
 
 - Small-batch lab machine: 50 to 200 rolls of 35 mm per day.
@@ -11,7 +26,7 @@ Status: **draft**. Everything on this page is `[SPECULATIVE]` unless tagged othe
 ## Transport
 
 - Continuous strip: rolls are spliced end to end with a leader, in the dark, then run through the line.
-- Roller racks in every tank. Line speed is fixed (starting guess: 1 m/min).
+- Roller racks in every tank. Line speed is fixed at 2.0 m/min, as on the K-LAB [R4-5].
 - **Time per step = film path length in that tank ÷ line speed.** Times are set by rack design and can't drift. Tune them by adding or removing rack loops.
 - Why not reels or dip-and-dunk: the red and blue re-exposures need a uniformly moving strip passing a light source. A continuous line makes that simple.
 
@@ -59,7 +74,23 @@ See the process sequence: [02-process-sequence.md](../02-process-sequence.md).
 → [wash] → [rinse] → [dryer] → [cut + mount]
 ```
 
-## Open questions
+## Path length per tank
 
-- Exact path length per tank, once times are known.
+`[INFERRED]` From the K-LAB times at 2.0 m/min [R4-5]:
+
+| Step | Time | Film path |
+|---|---|---|
+| First developer | 2:00 | 4 m |
+| First developer wash | 1:00 | 2 m |
+| Cyan developer | 2:00 | 4 m |
+| Yellow developer | 3:00 | 6 m |
+| Magenta developer | 4:00 | 8 m |
+| Conditioner | 1:00 | 2 m |
+| Bleach | 5:00 | 10 m |
+| Fixer | 3:00 | 6 m |
+| Each 2:00 wash | 2:00 | 4 m |
+
+About 61 m of film is in the wet section at any moment.
+
+## Open questions
 - Which components can be bought off the shelf (minilab parts, E-6 line parts).

@@ -11,7 +11,7 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 
 ## First developer
 
-5. Historical formula, time and temperature.
+5. Historical formula. Time and temperature are now known [R4-5]; the composition of Parts A, B and C isn't.
 6. Thiocyanate level for good highlights on a three-layer film.
 
 ## Colour developers
@@ -26,7 +26,7 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 
 ## Re-exposure
 
-11. Exact wavelengths and doses for red and blue re-exposure.
+11. Exact wavelengths and doses for red and blue re-exposure. The K-LAB used lamps with red and blue glass filters [R4-3], but no intensities are published.
 12. How much light leaks into the wrong layer, and how much colour contamination does that cause?
 
 ## Process control
