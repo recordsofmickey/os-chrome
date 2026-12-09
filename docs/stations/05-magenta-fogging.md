@@ -24,6 +24,8 @@ The K-14M fogging agent is still unknown. The best documented candidates:
 - `[KNOWN]` Patent R7 allows 0 to 2 g/L of a chemical fogging agent in the magenta developer, and R8 gives 10 to 100 mg/L as the preferred range for boron compounds in a colour developer.
 - `[KNOWN]` A full published alternative: fog in a separate potassium borohydride bath (0.10 g/L, 1 minute) before a magenta developer without fogging agent. Full formulas: [reference process](../reference-process-us3658525.md).
 
+- `[SPECULATIVE]` Safest option: white-light re-exposure instead of a chemical. See [safer-chemistry.md](../safer-chemistry.md#s7-white-light-instead-of-chemical-fogging).
+
 **TBAB is highly toxic.** See [safety-and-waste.md](../safety-and-waste.md) before any experiment.
 
 ## Process parameters

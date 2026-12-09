@@ -26,6 +26,10 @@ A full published set of colour developers for coupler-free film is now documente
 
 10. Which fogging agent works inside the magenta developer, without destroying the coupler or developer? Leads: amine boranes such as TBAB [R8] [R9], which are highly toxic. Is there a safer alternative?
 
+## Safer chemistry
+
+Every proposed swap in [safer-chemistry.md](safer-chemistry.md) is an open experiment. Highest priority: white-light fogging (S7) and replacing the ferricyanide bleach (S9).
+
 ## Re-exposure
 
 11. Re-exposure doses are known: red 1000 µW·s/cm² through a Corning 2403 or Fish-Schurman IR15 filter, blue 230 µW·s/cm² through a Fish-Schurman LB3 filter [R6]. Still open: the spectral transmission of those filters with the lamp, and what LED wavelength and dose would be equivalent.

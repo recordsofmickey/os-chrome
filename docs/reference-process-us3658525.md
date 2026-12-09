@@ -160,4 +160,4 @@ This list is not complete. Read the SDS for every chemical and [safety-and-waste
 
 - `[SPECULATIVE]` First experiment series: run this process by hand at 27 °C on expired historical film and see whether usable colour comes out at all.
 - `[SPECULATIVE]` The coupler names and patent numbers let a chemist look up the exact structures. Some may still be available from fine-chemical suppliers; others would need to be synthesised.
-- `[SPECULATIVE]` Swap in safer modern equivalents step by step: a ferric EDTA bleach instead of ferricyanide, and possibly no prehardener for modern film.
+- `[SPECULATIVE]` Swap in safer modern equivalents step by step. See [safer-chemistry.md](safer-chemistry.md).

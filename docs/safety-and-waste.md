@@ -21,6 +21,10 @@ Read this before doing any experiment. This page is a starting point, not a comp
 | Bleach | Ferric EDTA type | Irritant; EDTA is persistent in the environment |
 | Fixer | Thiosulfate | Releases sulfur dioxide with acids |
 
+## Safer alternatives
+
+Proposed replacements for the worst chemicals are in [safer-chemistry.md](safer-chemistry.md).
+
 ## Waste
 
 - Never pour photographic chemistry down the drain without checking local rules. In many places it counts as chemical waste.
