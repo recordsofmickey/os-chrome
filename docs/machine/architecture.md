@@ -11,7 +11,8 @@ The last generation of K-14M processing ran on the compact K-LAB, which is close
 - Transport speed 2.0 m/min ±2%, demand drive with a centre pacer, film tension 0.5 to 1.0 lb.
 - Six wet sections plus rem-jet tanks; developer tanks of 17.5 to 18.5 L; chiller for developer temperatures; air regenerates the bleach.
 - High-velocity impingement agitation in the developers.
-- Two re-exposure printers with red and blue glass filters, computer controlled.
+- Two re-exposure printers with red and blue glass filters, computer controlled. Consumable lamps: red 42 W, blue 20 W [R4-12].
+- Chiller set to 24 to 25 °C; solution filters 25 µm [R4-12].
 - Dryer at 41 ±3 °C.
 - Push and pull from −1½ to +3 stops.
 - Designed for at least one tank turnover every 2 weeks; average throughput 40 rolls of 135-36 per day. About 315 rolls of 135-36 in 4 hours of running.
@@ -56,6 +57,8 @@ The colour developer tanks are the most sensitive to carry-over. One colour deve
 - Every run logs: temperatures, line speed, LED doses, replenishment volumes, metres processed.
 
 ## Process control
+
+Full method and limits: [process-control.md](../process-control.md).
 
 - A pre-exposed control strip at the start of each session and every N metres.
 - Densitometer reading of red, green and blue: D-min, D-max, speed, contrast.

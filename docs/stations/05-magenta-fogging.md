@@ -14,9 +14,14 @@ Develop the remaining silver halide, which by now is only in the middle (green) 
 
 ## Chemistry
 
-To be documented. The fogging agent is one of the biggest unknowns in the project.
+The K-14M fogging agent is still unknown. The best documented candidates:
 
-- `[SPECULATIVE]` Candidates: fogging agents used in other reversal processes, such as the reversal bath agents in E-6. Must be compatible with the colour developer and coupler in the same bath.
+- `[KNOWN]` Kodak patented amine boranes, including tert-butylamine borane (TBAB), as nucleating agents added directly to a colour developer, replacing light re-exposure [R8].
+- `[KNOWN]` Kodak's E-4 process used exactly that: a colour developer with CD-3 and TBAB (sold as Kodak Reversal Agent RA-1) [R9].
+- `[INFERRED]` A K-14 magenta developer with an amine borane is plausible but **not confirmed**. Other documented fogging agents for colour developers include sodium borohydride and stannous complexes.
+- `[SPECULATIVE]` For a modern process, compare TBAB with the stannous reversal chemistry used in E-6, which is much less toxic, if it can work in the same bath as a colour developer and coupler.
+
+**TBAB is highly toxic.** See [safety-and-waste.md](../safety-and-waste.md) before any experiment.
 
 ## Process parameters
 

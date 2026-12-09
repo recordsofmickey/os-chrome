@@ -16,13 +16,13 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 
 ## Colour developers
 
-7. Which colour developing agent for each colour developer?
-8. Which coupler for each colour, and how do you keep it dissolved and stable in a working solution?
+7. Which colour developing agent for each colour developer? Lead: Kodak patent [R7](references.md).
+8. Which coupler for each colour, and how do you keep it dissolved and stable in a working solution? Lead: [R7](references.md).
 9. How fast do the colour developers oxidise or degrade, and what does replenishment look like?
 
 ## Fogging agent
 
-10. Which fogging agent works inside the magenta developer, without destroying the coupler or developer?
+10. Which fogging agent works inside the magenta developer, without destroying the coupler or developer? Leads: amine boranes such as TBAB [R8] [R9], which are highly toxic. Is there a safer alternative?
 
 ## Re-exposure
 
@@ -31,7 +31,7 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 
 ## Process control
 
-13. What does a control strip look like for this process, and what tolerances are acceptable?
+13. How to make control strips without Kodak's pre-exposed control film. The K-14M method and limits are known: see [process-control.md](process-control.md).
 
 ## Economics
 

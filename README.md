@@ -35,6 +35,7 @@ docs/
   02-process-sequence.md   Every step, in order, with status
   stations/                One file per processing station
   machine/                 The processing machine: transport, control, layout
+  process-control.md       Control strips, densitometry, limits, fault diagnosis
   safety-and-waste.md      Chemical safety, effluent, silver recovery
   open-questions.md        What nobody has figured out yet
   references.md            Sources
@@ -59,6 +60,7 @@ Details: [docs/00-principles.md](docs/00-principles.md)
 
 - **Chemists:** [open questions](docs/open-questions.md), especially the colour developers and fogging agent
 - **Engineers:** [machine architecture](docs/machine/architecture.md) and the [first developer station](docs/stations/02-first-developer.md)
+- **Primary source:** Kodak's K-14M manual (Z-50) is archived at [125px.com](https://125px.com/techdocs/kodak/#k-14-process-manual). Times, temperatures and process control in this repo come from it.
 - **People with old process manuals or lab experience:** please add sources to [references](docs/references.md). First-hand knowledge from former K-14 lab staff is the most valuable thing this project can get.
 - **Home experimenters:** read [safety](docs/safety-and-waste.md), then use the [experiment template](experiments/TEMPLATE.md)
 

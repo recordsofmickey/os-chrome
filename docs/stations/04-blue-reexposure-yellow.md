@@ -19,7 +19,9 @@ Make the remaining silver halide in the top, blue-sensitive layer developable, t
 
 ## Chemistry
 
-To be documented.
+- `[KNOWN]` K-14M yellow developer was a two-part solution; Part B was a separate kit that had to be warmed and dissolved [R4-4].
+- `[KNOWN]` Patent R7 covers specific yellow developer compositions, with a diffusible acylacetanilide yellow coupler [R7].
+- `[INFERRED]` A separately packaged Part B suggests a coupler that is hard to keep dissolved or stable once mixed.
 
 ## Process parameters
 

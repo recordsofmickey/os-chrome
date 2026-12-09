@@ -17,6 +17,7 @@ Read this before doing any experiment. This page is a starting point, not a comp
 | Colour developing agents | p-phenylenediamine derivatives | Strong skin sensitisers; dermatitis risk with repeated contact |
 | Alkalis | Carbonates, hydroxides | Eye and skin irritation or burns |
 | Thiocyanate | Potassium thiocyanate | Releases toxic gas with strong acids or oxidisers. Keep away from both |
+| Amine borane fogging agents | Tert-butylamine borane (TBAB) | **Highly toxic.** It made Kodak's E-4 process notorious. Don't use without proper training, fume extraction and the SDS |
 | Bleach | Ferric EDTA type | Irritant; EDTA is persistent in the environment |
 | Fixer | Thiosulfate | Releases sulfur dioxide with acids |
 

@@ -19,7 +19,16 @@ Make the remaining (undeveloped) silver halide in the bottom, red-sensitive laye
 
 ## Chemistry
 
-To be documented. Key unknowns: which colour developing agent, which coupler, and how to keep a coupler stable in solution.
+K-14M formulas are unknown. Closest documented source: a Kodak patent on colour developers for reversal processing with the couplers in solution [R7]:
+
+- `[KNOWN]` Developing agents: N-alkyl-N-alkoxyalkyl-p-phenylenediamines, for example N-ethyl-N-methoxyethyl-3-methyl-p-phenylenediamine [R7].
+- `[KNOWN]` Cyan couplers in the examples: a naphthamide (naphthol) coupler and phenol couplers [R7].
+- `[KNOWN]` Solvents and additives to keep couplers dissolved, such as hexylene glycol and polyoxyethylene; pH range 10 to 14 [R7].
+- `[INFERRED]` That this patent describes Kodachrome chemistry comes from a forum post [R10], not from the patent. Treat as a strong lead.
+
+Key unknowns: exact agent and coupler, concentrations, and how to keep the coupler stable in a working solution.
+
+- `[KNOWN]` Aeration of the cyan developer causes high red density in the yellow and magenta patches and in D-min [R4-8]. Keep air out: no leaky pumps, weirs high enough.
 
 ## Process parameters
 
