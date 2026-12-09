@@ -22,6 +22,8 @@ Use the ID (for example `[R1]`) in the docs. Add new sources at the end. Say wha
 | R9 | [Kodak CIS-111, *Formulas for Process E-4 Solutions*](https://filmcolors.org/wp-content/uploads/2025/12/Kodak_Formulas-for-Process-E-4-Solutions_CIS-111.pdf) | Manufacturer publication | Published E-4 formulas. Colour developer with CD-3 and tert-butylamine borane (Kodak Reversal Agent RA-1). Different process, but a documented example of a fogging colour developer |
 | R10 | [Photo.net thread "Another home K14"](https://www.photo.net/forums/topic/340680-another-home-k14/) and [Photrio thread "Kodachrome layering and development"](https://www.photrio.com/forum/threads/kodachrome-layering-and-development.141407/) | Forum, partly first-hand | Leads only. Points to R7; claims about rem-jet removal and the yellow filter. Verify before relying on them |
 
+| R17 | [Kodak J-211, *Measuring Silver in Photographic Processing Facilities*](https://125px.com/docs/unsorted/kodak/J211.pdf) | Manufacturer publication | Sampling and silver measurement methods, from test strips to lab analysis. Summarised in [safety-and-waste.md](safety-and-waste.md) |
+| R18 | [Kodak J-212, *The Technology of Silver Recovery for Photographic Processing Facilities*](https://125px.com/docs/unsorted/kodak/J212.pdf) | Manufacturer publication | Electrolysis, metallic replacement, precipitation, ion exchange. Summarised in [safety-and-waste.md](safety-and-waste.md) |
 | R11 | [Paweł Pająk, "Kodachrome DIY K14 Test", Flickr, 2019](https://www.flickr.com/photos/doctorspider/48558429727) | First-hand account | Full hand process with formulas, couplers and white-light magenta fogging. See [prior-work.md](prior-work.md) |
 | R12 | [Photrio thread "Reports of (Colour) Kodachrome Home Processing Emerge from Sydney"](https://www.photrio.com/forum/threads/reports-of-colour-kodachrome-home-processing-emerge-from-sydney.88518/) | Forum, first-hand | Stephen Frizza's 2012 colour results |
 | R13 | [The Phoblographer on Kelly-Shane Fuller](https://www.thephoblographer.com/?p=100127) and [blog post, 2017](http://quirkyguywithacamera.blogspot.com/2017/02/kodachrome-2017-in-color.html) | Article, blog | Home colour processing with couplers in the developer |
@@ -31,14 +33,13 @@ Use the ID (for example `[R1]`) in the docs. Add new sources at the end. Say wha
 
 Patent PDFs are archived in [sources/](sources/README.md); checksums for the Kodak documents are listed there too.
 
-Z-50-11 is titled "Environmental Information" and refers to Kodak documents J-211 and J-212, according to Reddit user u/CherryVanillaCoke (r/AnalogCommunity, December 2026). Said to be on 125px.com, but not found there yet: see [issue #7](https://github.com/recordsofmickey/os-chrome/issues/7).
+Z-50-11 ("Environmental Information") refers to Kodak J-211 and J-212, now listed as R17 and R18. Found via u/CherryVanillaCoke on r/AnalogCommunity.
 
 Sections of R4 not yet read: Z-50-1 (safety), Z-50-6 (operating), Z-50-7 (maintenance), Z-50-9 (PPMS), Z-50-10 (physical quality).
 
 ## Wanted
 
 - Chemical composition of the K-14M solutions (the manual gives catalogue numbers, not ingredients). Old safety data sheets may list ingredients
-- Kodak J-211 and J-212, the environmental documents that Z-50-11 points to (see above)
 - Re-exposure printer specifications: lamp, filters, intensity
 - Kodak process manuals for K-12
 - Kodak patents on the selective re-exposure process and the magenta fogging developer

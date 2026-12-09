@@ -34,7 +34,9 @@ The Kodak manuals and data sheets are copyrighted by Kodak, so they are **not** 
 | tg2044_1_02mar99.pdf | TG2044-1 K-Lab theory guide | https://125px.com/docs/unsorted/kodak/tg2044_1_02mar99.pdf | `5dadda88ad40a78cb238c5693c21bbde57c581960933afded4868cef274adb37` |
 | e55-2009_06.pdf | E-55 Kodachrome Professional data sheet | https://125px.com/docs/film/kodak/e55-2009_06.pdf | `89ef8788a2a830e84e342d9f6f200336f31b0327adbc4ae5396517b3cfc0d2aa` |
 | e88-2009_06.pdf | E-88 Kodachrome data sheet | https://125px.com/docs/film/kodak/e88-2009_06.pdf | `484aa096910b000231c40ee57e75a0a20d7b525be6903aa3a4523ddcdca53ef0` |
+| J211.pdf | J-211 Measuring silver in photographic processing facilities | https://125px.com/docs/unsorted/kodak/J211.pdf | `90d8a3ea2fe095a4dfcfcd53e0fd4c68eb767491a4d95d58f631f6ac907088ad` |
+| J212.pdf | J-212 The technology of silver recovery for photographic processing facilities | https://125px.com/docs/unsorted/kodak/J212.pdf | `d74ce2de1b92bbf934b879d228063b6d5ba0139c4b3f539b84f0353f060bd432` |
 
-Z-50-11 is missing from the online archive. It is titled "Environmental Information" and refers to Kodak J-211 and J-212 (see [references](../references.md)).
+Z-50-11 is missing from the online archive. It is titled "Environmental Information" and refers to Kodak J-211 and J-212, listed above.
 
 Tip: submit these URLs to the [Internet Archive's Wayback Machine](https://web.archive.org/save) so a public snapshot exists.
