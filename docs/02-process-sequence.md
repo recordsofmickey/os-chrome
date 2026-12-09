@@ -23,7 +23,9 @@ The K-14M sequence as run on the Kodak K-LAB processor `[KNOWN]` [R4-3] [R4-5]. 
 | 17 | Final rinse | 1:00 | ambient | Wetting agent against water spots | [08](stations/08-wash-rinse-dry.md) | stub |
 | 18 | Dryer | 6:00 | 41 ±3 | | [08](stations/08-wash-rinse-dry.md) | stub |
 
-Washes run at 1.4 L/min [R4-5]. Total wet time is about 30 minutes, plus 6 minutes of drying `[INFERRED]` from the table.
+Washes run at 1.4 L/min [R4-5]; the pre-bath rinse at 2.8 L/min [R6].
+
+**Source differences:** the theory guide [R6] gives the first developer wash as 0:45, where the mechanical specifications [R4-5] give 1:00. Its °C column also has conversion errors (first developer 37.2 ±0.3, fixer 27 ±3); its °F values match R4-5, so the °C values above are converted from °F. Total wet time is about 30 minutes, plus 6 minutes of drying `[INFERRED]` from the table.
 
 ## Order of the colour steps
 

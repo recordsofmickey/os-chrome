@@ -1,6 +1,10 @@
 # Film structure
 
-## Historical film (top to bottom)
+## Full layer stack per Kodak (base to surface) `[KNOWN]` [R6]
+
+Base with subbing layer → blue-red-sensitive emulsion → interlayer → blue-green-sensitive emulsion → interlayer → yellow filter layer → blue-sensitive emulsion → protective gelatin overcoat. The rem-jet backing sits on the back of the base.
+
+## Historical film (top to bottom, simplified)
 
 | # | Layer | Sensitive to | Dye formed in processing | Evidence |
 |---|---|---|---|---|

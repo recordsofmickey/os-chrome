@@ -11,7 +11,9 @@ Turn all metallic silver (from every development step) back into silver halide, 
 
 ## Chemistry
 
-To be documented.
+- `[KNOWN]` The conditioner also reduces carry-over of magenta developer into the bleach, which helps keep the bleach acidic [R6].
+- `[KNOWN]` The bleach uses iron(III) to oxidise silver to silver halide. The iron(II) formed is reoxidised by air bubbled through the bleach [R6].
+- `[KNOWN]` Conditioner 1:00 at room temperature; bleach 5:00 at 38 °C [R4-5] [R6].
 
 - `[SPECULATIVE]` Use a ferric EDTA or similar ferric chelate bleach, as in current E-6 and C-41 practice, for environmental reasons.
 

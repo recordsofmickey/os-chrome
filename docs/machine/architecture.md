@@ -13,6 +13,16 @@ The last generation of K-14M processing ran on the compact K-LAB, which is close
 - High-velocity impingement agitation in the developers.
 - Two re-exposure printers with red and blue glass filters, computer controlled. Consumable lamps: red 42 W, blue 20 W [R4-12].
 - Chiller set to 24 to 25 °C; solution filters 25 µm [R4-12].
+
+More detail from the theory guide `[KNOWN]` [R6]:
+
+- **Temperature:** one microprocessor board controls 8 temperatures with 3-wire RTD sensors: first, cyan, yellow and magenta developers, bleach, fixer and dryer, plus a heater boost and chiller boost. Setpoints and alarms over RS-232.
+- **Chiller trick:** chilled water runs through metal tubes in the bottom of each developer tank. That gives a constant cooling load for the heaters to work against, which makes temperature much more stable.
+- **Developer recirculation:** pump through a filter pot and heat exchanger, back to impingement tubes. A pressure switch cuts the heater if flow drops.
+- **Washes:** a pump draws from the bottom of the wash tank to spray heads; fresh water enters at the top and overflows to waste. Pre-bath rinse 2.8 L/min, other washes 1.4 L/min.
+- **Replenishment:** a separate computer sets rates per film type and times the pumps. A detector at the wet-section entrance tells film from leader; film type is entered at splicing.
+- **Air:** two air squeegees, one before the red printer and one at the dryer entrance. The dryer air line also aerates the bleach.
+- **Drive:** 7 demand drives plus pacer drives; tension 0.5 to 1.0 lb.
 - Dryer at 41 ±3 °C.
 - Push and pull from −1½ to +3 stops.
 - Designed for at least one tank turnover every 2 weeks; average throughput 40 rolls of 135-36 per day. About 315 rolls of 135-36 in 4 hours of running.

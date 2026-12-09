@@ -26,7 +26,7 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 
 ## Re-exposure
 
-11. Exact wavelengths and doses for red and blue re-exposure. The K-LAB used lamps with red and blue glass filters [R4-3], but no intensities are published.
+11. Re-exposure doses are known: red 1000 µW·s/cm² through a Corning 2403 or Fish-Schurman IR15 filter, blue 230 µW·s/cm² through a Fish-Schurman LB3 filter [R6]. Still open: the spectral transmission of those filters with the lamp, and what LED wavelength and dose would be equivalent.
 12. How much light leaks into the wrong layer, and how much colour contamination does that cause?
 
 ## Process control

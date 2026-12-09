@@ -39,6 +39,7 @@ docs/
   safety-and-waste.md      Chemical safety, effluent, silver recovery
   open-questions.md        What nobody has figured out yet
   references.md            Sources
+  sources/                 Archived patents, checksums of Kodak documents
   glossary.md              Terms
 experiments/               Experiment template and reports
 ```

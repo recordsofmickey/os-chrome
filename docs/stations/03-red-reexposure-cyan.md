@@ -12,6 +12,9 @@ Make the remaining (undeveloped) silver halide in the bottom, red-sensitive laye
 ## Re-exposure
 
 - `[KNOWN]` Printed through the base with a red glass filter. All red-layer silver halide must be exposed without exposing the blue and green layers. Some green-sensitive layers have slight red sensitivity, so red intensity must be accurately controlled [R4-3].
+- `[KNOWN]` Filter: Corning 2403 (nominal 2.5 mm) or Fish-Schurman IR15 (nominal 1.4 mm). Dose: **1000 µW·s/cm²** [R6].
+- `[KNOWN]` Each printer has a lamp, lamphouse and photodetector. An embedded computer measures the delivered exposure and adjusts lamp voltage to hit the setpoint. At power-up the lamps sweep from lowest to highest voltage to build a voltage table [R6].
+- `[KNOWN]` An air squeegee dries the film surface just before the red printer [R6].
 - `[KNOWN]` Cyan developer: 2:00 at 37.8 ±0.06 °C, then wash 2:00 at 38 ±1 °C. Replenishment 92.1 mL/ft² [R4-5].
 - `[SPECULATIVE]` Narrowband red LED array, around 650 nm, across the full film width, on the base side.
 - `[SPECULATIVE]` Photodiode feedback to hold dose constant; dose tied to line speed.
