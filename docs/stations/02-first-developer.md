@@ -76,7 +76,7 @@ Proposal, `[SPECULATIVE]` unless tagged:
 2. Test film: expired historical film, or any black-and-white film to start with. First developer + fix gives a B&W negative, which is enough to measure.
 3. Expose step wedges with a sensitometer, or a carefully controlled camera exposure of a step tablet.
 4. Change one variable at a time: thiocyanate, temperature, time.
-5. Plot characteristic curves. Record everything with the [experiment template](../../experiments/TEMPLATE.md).
+5. Plot characteristic curves. Record everything with the [experiment template](https://github.com/recordsofmickey/os-chrome/blob/master/experiments/TEMPLATE.md).
 
 Caveat: expired film has fog and speed loss, so numbers found this way will be off for any new emulsion.
 

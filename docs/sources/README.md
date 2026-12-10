@@ -4,7 +4,7 @@ Copies of source documents, so the project doesn't depend on links staying up.
 
 ## In this repo: patents
 
-US patents are public documents, so full copies are kept in [patents/](patents/).
+US patents are public documents, so full copies are kept in [patents/](https://github.com/recordsofmickey/os-chrome/tree/master/docs/sources/patents).
 
 | File | Patent | Ref |
 |---|---|---|

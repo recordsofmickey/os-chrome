@@ -2,7 +2,7 @@
 
 Proposed replacements for the most hazardous chemicals in the [reference process](reference-process-us3658525.md) and in historical K-14. None of this chemistry is harmless; the goal is to remove the worst hazards where possible and handle the rest properly.
 
-Every swap below is **untested** for this process. Each one is an open experiment: pick one, test it with the [experiment template](../experiments/TEMPLATE.md), and update the status here.
+Every swap below is **untested** for this process. Each one is an open experiment: pick one, test it with the [experiment template](https://github.com/recordsofmickey/os-chrome/blob/master/experiments/TEMPLATE.md), and update the status here.
 
 ## Summary
 

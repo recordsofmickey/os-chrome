@@ -4,6 +4,8 @@ An open, collaborative blueprint for a **non-substantive colour reversal process
 
 This is the principle behind the classic K-14 process. The goal of this project is to document, theorise and eventually test a modern, buildable version of it: film structure, chemistry, and a small-batch processing machine.
 
+**Read the docs as a website: [recordsofmickey.github.io/os-chrome](https://recordsofmickey.github.io/os-chrome/)**
+
 > **Status:** theory and documentation. Nothing here has been built or tested yet.
 >
 > **Not affiliated with Eastman Kodak or Kodak Alaris.** "Kodachrome" and "Kodak" are trademarks of their owners and are used here only to describe historical products. This project does not use, and will not use, those names for anything it produces.
@@ -70,7 +72,7 @@ Details: [docs/00-principles.md](docs/00-principles.md)
 - **People with old process manuals or lab experience:** please add sources to [references](docs/references.md). First-hand knowledge from former K-14 lab staff is the most valuable thing this project can get.
 - **Home experimenters:** read [safety](docs/safety-and-waste.md), then use the [experiment template](experiments/TEMPLATE.md)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md). No GitHub account? Email hello@icangetnosaasisfaction.com and it will be added with credit.
 
 ## License
 

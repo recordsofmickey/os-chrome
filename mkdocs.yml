@@ -1,0 +1,74 @@
+site_name: os-chrome
+site_description: An open blueprint for a non-substantive (K-14 style) colour reversal process
+site_url: https://recordsofmickey.github.io/os-chrome/
+repo_url: https://github.com/recordsofmickey/os-chrome
+repo_name: recordsofmickey/os-chrome
+edit_uri: edit/master/docs/
+copyright: Documentation licensed under CC BY-SA 4.0. Not affiliated with Eastman Kodak or Kodak Alaris.
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Principles: 00-principles.md
+  - Process:
+      - Film structure: 01-film-structure.md
+      - Process sequence: 02-process-sequence.md
+      - Process control: process-control.md
+  - Stations:
+      - 01 Backing removal: stations/01-backing-removal.md
+      - 02 First developer: stations/02-first-developer.md
+      - 03 Red re-exposure and cyan: stations/03-red-reexposure-cyan.md
+      - 04 Blue re-exposure and yellow: stations/04-blue-reexposure-yellow.md
+      - 05 Magenta and fogging: stations/05-magenta-fogging.md
+      - 06 Conditioner and bleach: stations/06-conditioner-bleach.md
+      - 07 Fix: stations/07-fix.md
+      - 08 Wash, rinse and dry: stations/08-wash-rinse-dry.md
+  - Machine:
+      - Architecture: machine/architecture.md
+  - Chemistry:
+      - Reference process (US 3,658,525): reference-process-us3658525.md
+      - Safer chemistry: safer-chemistry.md
+      - Safety and waste: safety-and-waste.md
+  - Research:
+      - Open questions: open-questions.md
+      - Prior work: prior-work.md
+      - References: references.md
+      - Sources archive: sources/README.md
+      - Glossary: glossary.md
