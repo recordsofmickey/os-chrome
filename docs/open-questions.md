@@ -35,6 +35,10 @@ Every proposed swap in [safer-chemistry.md](safer-chemistry.md) is an open exper
 11. Re-exposure doses are known: red 1000 µW·s/cm² through a Corning 2403 or Fish-Schurman IR15 filter, blue 230 µW·s/cm² through a Fish-Schurman LB3 filter [R6]. Still open: the spectral transmission of those filters with the lamp, and what LED wavelength and dose would be equivalent.
 12. How much light leaks into the wrong layer, and how much colour contamination does that cause?
 
+## Machine
+
+- Which used film processor makes the best donor (number of tanks, tank volume, room for re-exposure stations)? Can two be coupled with a light-tight transfer? See [machine architecture](machine/architecture.md#off-the-shelf-parts).
+
 ## Process control
 
 13. How to make control strips without Kodak's pre-exposed control film. The K-14M method and limits are known: see [process-control.md](process-control.md).
