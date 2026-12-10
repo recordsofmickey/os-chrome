@@ -2,7 +2,24 @@
 
 ## Goal
 
-Document a complete, buildable non-substantive colour reversal system: film, chemistry and machine. Historical accuracy matters only where it helps. A modern version can, and probably should, use different chemicals, light sources and controls than the original.
+Make the process **understood and buildable**, not build it. Three layers:
+
+1. **Understand:** how K-14 works and why each step is there, from primary sources.
+2. **Simplify:** the minimum process that still gives a full-colour image, with safer chemistry where possible.
+3. **Keep the look:** a simplified process only counts if the result stays close to **Kodachrome 64**.
+
+The end result is documentation that lets someone else build a process and machine with confidence. This project doesn't build machines or offer processing; anyone may use the documentation to do so (see the license).
+
+Historical accuracy matters only where it helps. A modern version can, and probably should, use different chemicals, light sources and controls than the original.
+
+## The reference: Kodachrome 64
+
+"The Kodachrome look" is made measurable by using Kodachrome 64 as the reference:
+
+- `[INFERRED]` The look comes mainly from the dyes (set by the couplers in the colour developers), the thin coupler-free layers (sharpness), the steep curve with deep D-max, and interimage effects between layers.
+- `[INFERRED]` Most simplifications (fewer washes, white-light fogging, bleach-fix) mainly affect consistency, as long as development runs to completion. **Coupler choice affects the look most.**
+- `[SPECULATIVE]` Targets: the dye density curves, characteristic curve and spectral sensitivity in Kodak data sheet E-88 [R5]. A process variant keeps the look if its results land close to those curves.
+- Why K-64: it is the best-documented Kodachrome, Kodak's K-14M control film was K-64 [R4-8], and it is the expired Kodachrome most often found for testing.
 
 ## Evidence levels
 

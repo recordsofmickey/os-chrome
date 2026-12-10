@@ -2,7 +2,7 @@
 
 An open, collaborative blueprint for a **non-substantive colour reversal process**: a film-and-chemistry system where the colour dyes are not built into the film, but added layer by layer during development.
 
-This is the principle behind the classic K-14 process. The goal of this project is to document, theorise and eventually test a modern, buildable version of it: film structure, chemistry, and a small-batch processing machine.
+This is the principle behind the classic K-14 process. The goal is to understand that process completely, work out how it could be done in a simpler way while keeping the look of Kodachrome 64, and document all of it so that someone else can build it. The project itself doesn't build machines or offer processing.
 
 **Read the docs as a website: [recordsofmickey.github.io/os-chrome](https://recordsofmickey.github.io/os-chrome/)**
 
