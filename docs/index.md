@@ -47,7 +47,7 @@ More in [principles](00-principles.md).
 
 - **Pick a small task:** the [issues on GitHub](https://github.com/recordsofmickey/os-chrome/issues) are split into tasks one person can do. New here? Try a [good first issue](https://github.com/recordsofmickey/os-chrome/labels/good%20first%20issue).
 - **Ask or share a lead:** use [GitHub Discussions](https://github.com/recordsofmickey/os-chrome/discussions).
-- **No GitHub account, or not familiar with Git?** Email [hello@icangetnosaasisfaction.com](mailto:hello@icangetnosaasisfaction.com) with your source, correction or result. It will be added with credit.
+- **No GitHub account, or not familiar with Git?** Email [michiel@rolllog.io](mailto:michiel@rolllog.io) with your source, correction or result. It will be added with credit.
 - **Comfortable with Git:** see the [contributing guide](https://github.com/recordsofmickey/os-chrome/blob/master/CONTRIBUTING.md).
 
 Documentation is licensed under [CC BY-SA 4.0](https://github.com/recordsofmickey/os-chrome/blob/master/LICENSE).

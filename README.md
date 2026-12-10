@@ -72,7 +72,7 @@ Details: [docs/00-principles.md](docs/00-principles.md)
 - **People with old process manuals or lab experience:** please add sources to [references](docs/references.md). First-hand knowledge from former K-14 lab staff is the most valuable thing this project can get.
 - **Home experimenters:** read [safety](docs/safety-and-waste.md), then use the [experiment template](experiments/TEMPLATE.md)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). No GitHub account? Email hello@icangetnosaasisfaction.com and it will be added with credit.
+See [CONTRIBUTING.md](CONTRIBUTING.md). No GitHub account? Email michiel@rolllog.io and it will be added with credit.
 
 ## License
 
