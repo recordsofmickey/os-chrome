@@ -105,5 +105,47 @@ See the process sequence: [02-process-sequence.md](../02-process-sequence.md).
 
 About 61 m of film is in the wet section at any moment.
 
+## Off-the-shelf parts
+
+Most of the machine exists as photo-lab parts. What doesn't exist is the combination: enough tanks, and re-exposure stations between them.
+
+### Option A: a surviving K-Lab
+
+- `[KNOWN]` Forum reports (2010s) say Rocky Mountain Film Lab owned K-14 machines with no plans to restart them, and that one K-Lab was saved for refurbishment, with nothing heard since [R19]. Dwayne's machine may have been scrapped [R19].
+- `[SPECULATIVE]` Worth asking around, but don't count on it.
+
+### Option B: rebuild a used C-41 minilab film processor
+
+The most realistic base for a first machine.
+
+- `[KNOWN]` The Noritsu QSF-V30 and V50 are leader-card processors: film is spliced to a plastic card that a toothed belt pulls through the tanks, with rollers touching only the film edges [R20]. Close to the K-Lab's transport.
+- `[KNOWN]` V50: about 589 mm/min, about 54 × 107 × 163 cm [R20].
+- `[KNOWN]` Prices seen in 2026: around €15,500 for a fully refurbished V30, and about $3,500 to $4,500 for used units from Asian resellers [R20].
+- `[KNOWN]` Spare parts are still sold: leader cards, splicing tape, rollers, gears, heater sensors and circulation pumps [R20].
+- `[INFERRED]` At about 0.6 m/min, the K-14M times need short film paths: for example 1.2 m for the 2:00 first developer and 2.4 m for the 4:00 magenta developer. Smaller tanks, less chemistry.
+- `[INFERRED]` The catch: a C-41 film processor has about 8 tanks, K-14M needs about 15 baths plus two re-exposure stations. Options: two processors in series, extra tank modules, or a shorter process (see [safer chemistry](../safer-chemistry.md)).
+- `[SPECULATIVE]` Re-exposure stations go in the crossovers between tanks, after an air squeegee, in a light-tight housing.
+
+### Option C: build from components
+
+All parts below are standard photo-lab or industrial parts.
+
+| Function | Off-the-shelf part | Evidence |
+|---|---|---|
+| Recirculation | Magnetic drive pumps (for example Iwaki), the type minilabs use | `[KNOWN]` [R20] |
+| Replenishment | Bellows or peristaltic dosing pumps; Iwaki bellows pumps were used in minilabs | `[KNOWN]` [R20] |
+| Transport | Leader cards, belts, rollers and racks from Noritsu or Fuji film processors | `[KNOWN]` [R20] |
+| Filters | 25 µm cartridge filters, as on the K-Lab | `[KNOWN]` [R4-12] |
+| Temperature | Titanium immersion heaters, RTD (Pt100) sensors, PID controllers, a small recirculating chiller | `[INFERRED]` |
+| Re-exposure | High-power narrowband LED modules, a constant-current driver, a photodiode with a microcontroller | `[INFERRED]` |
+| Silver recovery | Electrolytic cell or steel-wool cartridges | `[KNOWN]` [R18] |
+| Control | PLC or microcontroller, plus a small PC for logging | `[INFERRED]` |
+| Dryer | Dryer section from a used film processor | `[INFERRED]` |
+
+### For experiments
+
+- `[INFERRED]` A rotary processor (Jobo CPE or similar) plus a hand-held LED rig is enough for first tests. The drum is opened in the dark for each re-exposure.
+
 ## Open questions
-- Which components can be bought off the shelf (minilab parts, E-6 line parts).
+- Which film processor model makes the best donor: number of tanks, tank volume, and room between tanks for re-exposure stations.
+- Can two minilab processors be coupled with a light-tight transfer?
