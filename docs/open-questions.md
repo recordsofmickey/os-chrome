@@ -4,6 +4,8 @@ The big unknowns, roughly ordered by how much they block the project. Pick one, 
 
 ## Film
 
+See also [getting film](film.md).
+
 1. Can a modern coating line produce three coupler-free emulsions with clean enough spectral separation?
 2. What replaces the yellow filter layer, and how does it become opaque in the first developer?
 3. Can the anti-halation layer be made soluble in processing, removing the backing removal step?

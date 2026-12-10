@@ -31,6 +31,10 @@ Key point: **none of the emulsion layers contain dye couplers.** They are black-
 - `[INFERRED]` An anti-halation layer. It doesn't have to be rem-jet. A modern film could use a soluble dyed layer, which would remove step 1.
 - `[SPECULATIVE]` Could be coated on a current colour or black-and-white coating line, since there are no couplers to formulate.
 
+## Getting film
+
+Options for new or test film are on [getting film](film.md).
+
 ## Open questions
 
 See [open-questions.md](open-questions.md#film).

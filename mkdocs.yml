@@ -49,6 +49,7 @@ nav:
   - Principles: 00-principles.md
   - Process:
       - Film structure: 01-film-structure.md
+      - Getting film: film.md
       - Process sequence: 02-process-sequence.md
       - Process control: process-control.md
   - Stations:
