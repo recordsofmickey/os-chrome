@@ -10,6 +10,7 @@ US patents are public documents, so full copies are kept in [patents/](https://g
 |---|---|---|
 | [US3658525.pdf](patents/US3658525.pdf) | *Reversal color photographic processes*, Eastman Kodak, 1972 | [R7](../references.md) |
 | [US3246987.pdf](patents/US3246987.pdf) | *Method for elimination of reversal reexposure in processing photographic elements* | [R8](../references.md) |
+| [US2252718.pdf](patents/US2252718.pdf) | *Reversal process of color photography*, Mannes and Godowsky, 1941 (filed 1938) | [R28](../references.md) |
 | [US4366234.pdf](patents/US4366234.pdf) | *Process for preparing photographic solutions containing hydroquinone monosulphonate* | [R3](../references.md) |
 
 These are scanned images without a text layer. OCR text (Tesseract 5, unedited, contains errors) sits next to each PDF as a `.txt` file. Always check numbers against the scan.

@@ -138,6 +138,39 @@ Cellulose acetate base, coated in succession with: red-sensitive silver bromoiod
 
 A conventional alkali bromide plus alkali ferricyanide bleach, and a conventional thiosulfate fix. No amounts given.
 
+## Second reference: US 2,252,718 (1938)
+
+The original Kodachrome reversal patent by Mannes and Godowsky (filed January 1938, granted August 1941) [R28] gives a simpler, older example with only **light re-exposures and simple couplers**. Adrian Cousins used its colour developers in 2021 (see [prior work](prior-work.md#adrian-cousins-2021-r27)). Read from the [scan](sources/patents/US2252718.pdf) with OCR `[KNOWN]` [R28]; some amounts were unreadable and are marked *(unclear)*.
+
+Sequence in the example:
+
+1. First developer, 10 min at 20 °C
+2. Wash about 5 min
+3. Red light through the base (longer than 640 nm), about 20 s at 100 foot-candles
+4. Cyan developer, 12 min; wash
+5. Green or white light through the base, 2,000 to 13,000 foot-candles for about 20 s. Only the middle layer responds: the bottom layer is already developed and the yellow filter shields the top layer
+6. Magenta developer, about 10 min; wash 5 min
+7. White light from the emulsion side, about 2,000 foot-candles for about 20 s (optionally through a blue or violet filter)
+8. Yellow developer, about 5 min; wash 5 min
+9. Ferricyanide bleach, about 6 min
+10. Hypo fix, about 4 min; wash; dry
+
+Note the order: cyan, **magenta**, yellow, all reached with light. K-14M later used cyan, yellow, then magenta with a chemical fogging agent.
+
+Formulas (per litre):
+
+| Bath | Components |
+|---|---|
+| First developer | Metol 6 g, hydroquinone 10 g, sodium sulfite *(unclear)*, sodium carbonate *(unclear)*, potassium bromide 2 g, potassium thiocyanate *(unclear)* |
+| Cyan developer | A: p-aminodiethylaniline hydrochloride 2 g, sodium sulfite 6 g, sodium carbonate *(unclear)*, potassium bromide *(unclear)*, potassium thiocyanate 1 g, water to 950 mL. B: **o-hydroxydiphenyl (2-phenylphenol) 3 g** in sodium hydroxide 5 g and water 50 mL. Add B to A |
+| Magenta developer | A: p-aminodiethylaniline hydrochloride *(unclear)*, sodium sulfite *(unclear)*, potassium bromide 2 g, water. B: **1-phenyl-3-methyl-5-pyrazolone 3 g** in sodium hydroxide 3 g and water 50 mL |
+| Yellow developer | A: p-aminodiethylaniline hydrochloride 1 g, sodium sulfite 1 g *(unclear)*, potassium thiocyanate 1 g *(unclear)*, water to 990 mL. B: **acetoacetanilide 10 g** in sodium hydroxide 1 g and water 10 mL |
+| Bleach | Potassium ferricyanide *(unclear)*, ammonia 28 % 2.5 mL *(unclear)*, potassium bromide 5 g |
+
+- `[INFERRED]` All three couplers are simple, cheap and commercially available. 1-Phenyl-3-methyl-5-pyrazolone is also sold as the drug edaravone.
+- `[INFERRED]` p-Aminodiethylaniline (N,N-diethyl-p-phenylenediamine) is close to CD-2. It is a strong skin sensitiser and toxic: see [safety](safety-and-waste.md).
+- `[SPECULATIVE]` Together with option 1 on [getting film](film.md), these couplers are a natural first set for single-dye tests on black-and-white film.
+
 ## General ranges from the same patent `[KNOWN]`
 
 Cyan and yellow developers for coupler-free film, per litre: hexametaphosphate 0 to 3 g, sulfite 3 to 20 g, bromide 0.2 to 5 g, trisodium phosphate 20 to 60 g, iodide (0.1 %) 2 to 50 mL, colour developing agent 0.5 to 10 g, antifoggant (1 %) 1 to 40 mL, sulfate 0 to 70 g, diffusible coupler 0.5 to 8 g, hexylene glycol 0 to 20 mL, diethylhydroxylamine (85 %) 0.3 to 10 mL, competing coupler 0 to 8 g, auxiliary developer 0.1 to 2 g, pH 10 to 14.

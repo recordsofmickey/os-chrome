@@ -4,6 +4,72 @@ Other people who tried to process coupler-free film in colour after K-14 ended, 
 
 ## Hand processing in colour
 
+Overview, newest first:
+
+| Who | Year | Film | Published detail |
+|---|---|---|---|
+| Adrian Cousins (adycousins) | 2021 | Super 8 Kodachrome | Full step list, times, temperatures, re-exposure doses and filters; formulas by patent reference |
+| VSCO R&D | around 2018 to 2020 | Kodachrome (KC25 preset) | Approach and lessons, no formulas |
+| Kelly-Shane Fuller | 2017 to 2020 | Kodachrome 64 | Step list and lessons, no formulas |
+| Paweł Pająk | 2019 | Kodachrome 25 | Full formulas, couplers, step list |
+| Stephen Frizza | 2012 | Kodachrome 64 | Results only |
+
+Thanks to u/5_photons on r/AnalogCommunity for pointing to several of these.
+
+### Adrian Cousins, 2021 [R27]
+
+The most recent and most reproducible account. Posted on Photrio as user adycousins (the full name is from community reports, not the thread). Super 8 Kodachrome processed in colour in a kitchen, with a Lomo tank and a home-built re-exposure device. He says he has no formal photographic training.
+
+Sources he combined `[KNOWN]` [R27], the same ones this project uses:
+
+- Colour developers and couplers from the original 1938 Mannes and Godowsky patent, US 2,252,718 [R28]. Isopropyl alcohol as solvent for the yellow coupler. See [the 1938 formulas](reference-process-us3658525.md#second-reference-us-2252718-1938).
+- First developer from Bent and Mowrey, US 3,658,525 [R7] (the [reference process](reference-process-us3658525.md)).
+- Re-exposure doses from the Kodak K-Lab theory guide [R6].
+
+Process `[KNOWN]` [R27]:
+
+| Step | Time | Temp |
+|---|---|---|
+| Rem-jet removal bath | 5:00 | |
+| Wash | 4:00 | |
+| First developer | 4:00 | |
+| Wash | 2:00 | |
+| Remove from spiral, remove rem-jet | | |
+| Red re-exposure: 1000 µW·s/cm² through a 5 mm Kopp 2403 filter | | |
+| Cyan developer (coupler added just before) | 12:00 | 20 °C |
+| Wash | 3:00 | |
+| Blue re-exposure: 230 µW·s/cm² through a 5 mm Schott BG25 filter | | |
+| Yellow developer | 10:00 | 20 °C |
+| Wash | 3:00 | |
+| White light exposure | 8:00 | |
+| Magenta developer | 5:00 | 20 °C |
+| Wash, ferricyanide bleach, wash | 3:00, 8:00, 1:00 | bleach 24 °C |
+| Sodium thiosulfate fixer | 6:00 | 24 °C |
+| Wash | 6:00 | |
+| Stabiliser | 1:00 | 24 °C |
+
+Re-exposure device `[KNOWN]` [R27]: Arduino-controlled, measures dose in µW·s/cm² and moves the film past lamp and filter at a regulated speed, using Rob Tillaart's open Arduino library. He replaced the Fish-Schurman LB3 blue filter, no longer available, with a Schott BG25.
+
+Why it matters:
+
+- `[KNOWN]` It shows the Kodak doses from the theory guide work as published, with modern filters.
+- `[KNOWN]` Another case of white light replacing chemical fogging, see [safer chemistry S7](safer-chemistry.md#s7-white-light-instead-of-chemical-fogging).
+- `[INFERRED]` Room-temperature colour development with longer times works, which makes hand processing simpler.
+- `[SPECULATIVE]` His re-exposure device is a ready answer to [issue #17](https://github.com/recordsofmickey/os-chrome/issues/17). Worth asking whether he'd share the design.
+
+### VSCO R&D, around 2018 to 2020 [R25]
+
+The photo app company VSCO processed real Kodachrome in colour to build a digital preset (KC25), rather than modelling it by eye. Written up by Kyle Hale on the VSCO engineering blog, August 2020.
+
+- `[KNOWN]` About two years of work, with custom-synthesised chemicals and custom-built hardware [R25].
+- `[KNOWN]` Expired film, kept frozen. Separate cyan, yellow and magenta developers mixed from custom chemicals. A small test strip took hours by hand in the dark; about ten tests a week [R25].
+- `[KNOWN]` Early results had poor density and extremely low contrast. After months of iteration they reached acceptable D-min and D-max, colour balance, and consistency within a batch [R25].
+- `[KNOWN]` They used single-dye-layer tests, logged every experiment, and automated parts of the process for consistency [R25].
+- `[KNOWN]` The resulting digital model still needed contrast and channel corrections to match original K-14 slides [R25].
+- No formulas, couplers or timings published.
+
+Why it matters: a well-funded team confirms that D-min, D-max and contrast are the hard targets, and that testing one dye layer at a time works, the approach of [getting film, option 1](film.md#1-test-the-chemistry-on-ordinary-black-and-white-film).
+
 ### Paweł Pająk, 2019 [R11]
 
 The most complete public account so far. Kodachrome 25, shot in a Canon AE-1 Program, processed in colour by hand with formulas he based on Kodak patents and books. He calls the result far from the final look he wants, but with colour clearly present. He credits Kelly-Shane Fuller with doing it first and sharing which couplers to use.
@@ -32,7 +98,24 @@ Couplers `[KNOWN]` [R11]:
 | Yellow | p-Chloroacetoacetanilide |
 | Magenta | 4-Nitrophenylacetonitrile |
 
-Couplers were dissolved in a small amount of acetone warmed to about 35 °C and added to the colour developer just before use. One colour developer base with CD-3 (10 g/L) was used, with 3 g/L of coupler.
+Couplers were dissolved in a small amount of acetone warmed to about 35 °C and added to the colour developer just before use.
+
+Formulas per litre `[KNOWN]` [R11]:
+
+| First developer | Amount | | Colour developer base | Amount |
+|---|---|---|---|---|
+| Sodium hexametaphosphate | 0.70 g | | Sodium hexametaphosphate | 0.6 g |
+| Sodium sulfite | 79 g | | Sodium sulfite | 10 g |
+| Metol | 5 g | | Potassium bromide | 0.55 g |
+| Sodium hydroxide | 1 g | | Potassium iodide (1 %) | 26 mL |
+| Hydroquinone | 2 g | | CD-3 | 10 g |
+| Sodium carbonate | 35 g | | Sodium hydroxide | 2.1 g |
+| Potassium iodide (1 %) | 12.5 mL | | Hydroxylamine hydrochloride | 0.65 g |
+| Potassium bromide | 3.5 g | | Sodium phosphate | 40 g |
+| Potassium thiocyanate | 1.4 g | | Phenidone | 0.5 g |
+| | | | Coupler | 3 g |
+
+No temperatures given. Bleach-fix from a C-41 kit. His colour developer base closely follows the yellow developer of the reference process, with CD-3 as developing agent.
 
 Why it matters for this project:
 
@@ -40,9 +123,17 @@ Why it matters for this project:
 - White-light fogging of the magenta layer worked: evidence for [safer-chemistry S7](safer-chemistry.md#s7-white-light-instead-of-chemical-fogging).
 - The three couplers are simple, commercially available chemicals. That makes a first experiment realistic.
 
-### Kelly-Shane Fuller, 2017 [R13]
+### Kelly-Shane Fuller, 2017 to 2020 [R13] [R26]
 
-Oregon-based photographer who produced colour slides from Kodachrome at home, using a process he describes as cumbersome and imperfect. Credited by Pająk with first sharing which couplers to use. His full method doesn't seem to be public.
+Oregon-based photographer who brought back colour processing of Kodachrome 64, credited by Pająk with first sharing which couplers to use. Wrote it up on EMULSIVE in May 2020.
+
+- `[KNOWN]` Steps: first developer, rem-jet removal, then cyan, yellow and magenta colour developers with red, blue and full-spectrum light re-exposures between them, ferric bleach, fix, washes in between [R26].
+- `[KNOWN]` Done in the dark in a processing machine he built, with a multicoloured LED flashlight for the re-exposures. Chemicals ordered from China; many original chemicals were unavailable and he researched replacements for about six months before the first test [R26].
+- `[KNOWN]` First roll: colour, but wrong balance, some wrong colours, a very thin slide. Later rolls improved, with many failures along the way [R26].
+- `[KNOWN]` Ongoing problems: base fog (he was working on a stabilising chemistry), and results depending strongly on the age and storage of each roll. A bug in his machine. He stopped accepting customer rolls for a while; a sponsoring company later provided lab services [R26].
+- No formulas, times or temperatures published.
+
+Why it matters: base fog and roll-to-roll variation in expired film are the practical problems to plan for.
 
 ### Stephen Frizza, 2012 to around 2018 [R12] [R21] [R22] [R23]
 
