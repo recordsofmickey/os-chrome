@@ -51,6 +51,7 @@ nav:
   - Process:
       - Film structure: 01-film-structure.md
       - Getting film: film.md
+      - Kodachrome 64 reference curves: kodachrome-64-reference.md
       - Process sequence: 02-process-sequence.md
       - Process control: process-control.md
   - Stations:
