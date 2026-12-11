@@ -64,6 +64,8 @@ Details: [docs/00-principles.md](docs/00-principles.md)
 
 ## Where to start
 
+**Short version:** [what we know so far](docs/what-we-know.md).
+
 **Pick a small task:** the [issues](https://github.com/recordsofmickey/os-chrome/issues) are split into tasks one person can do, from reading a manual section to a one-evening experiment. New here? Start with a [good first issue](https://github.com/recordsofmickey/os-chrome/labels/good%20first%20issue).
 
 - **Chemists:** start with the [reference process](docs/reference-process-us3658525.md), then the [open questions](docs/open-questions.md), especially the colour developers and fogging agent

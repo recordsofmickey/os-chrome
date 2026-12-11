@@ -46,6 +46,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - What we know so far: what-we-know.md
   - Principles: 00-principles.md
   - Process:
       - Film structure: 01-film-structure.md

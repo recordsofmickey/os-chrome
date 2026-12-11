@@ -24,6 +24,7 @@ Full sequence with Kodak's times and temperatures: [process sequence](02-process
 
 ## Where to start
 
+- **New here:** read [what we know so far](what-we-know.md), a one-page summary.
 - **Curious:** read the [process sequence](02-process-sequence.md) and the [film structure](01-film-structure.md).
 - **Chemists:** start with the [reference process](reference-process-us3658525.md), then the [open questions](open-questions.md) and [safer chemistry](safer-chemistry.md).
 - **Engineers:** the [machine architecture](machine/architecture.md) and the [first developer station](stations/02-first-developer.md).
