@@ -69,6 +69,8 @@ All values on regular grids, as CSV:
 
 ## How to compare a test against these curves
 
+**Use the [compare tool](tools/compare.md):** paste spectral data or enter densitometer readings, and it does the comparison for you.
+
 `[SPECULATIVE]` For a single-dye test on black-and-white film (see [issue #21](https://github.com/recordsofmickey/os-chrome/issues/21)):
 
 1. Measure the spectral density of the dye patch with a spectrophotometer, every 5 to 10 nm from 400 to 700 nm. Subtract the base (an unexposed, processed patch).

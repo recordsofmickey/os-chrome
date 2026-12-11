@@ -1,0 +1,17 @@
+.k64-compare .cmp-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-end; margin: 0.8rem 0; }
+.k64-compare label { display: block; font-size: 0.75rem; }
+.k64-compare select,
+.k64-compare input[type=number],
+.k64-compare textarea {
+  font: inherit; font-size: 0.75rem; color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 4px; padding: 0.3rem 0.4rem; margin-top: 0.2rem;
+}
+.k64-compare textarea { width: 100%; font-family: var(--md-code-font-family); }
+.k64-compare input[type=number] { width: 6rem; }
+.k64-compare fieldset.cmp-mode { border: none; padding: 0; margin: 0; display: flex; gap: 1rem; align-items: center; }
+.k64-compare fieldset.cmp-mode legend { font-size: 0.75rem; padding: 0; margin-bottom: 0.2rem; }
+.k64-compare fieldset.cmp-mode label { display: inline-flex; gap: 0.3rem; align-items: center; }
+.k64-compare #cmp-chart { width: 100%; max-width: 720px; height: auto; display: block; margin: 1rem 0; }
+.k64-compare .cmp-error { color: #c62828; font-size: 0.75rem; min-height: 1em; }
+.k64-compare .cmp-inputs input { width: 5rem; }

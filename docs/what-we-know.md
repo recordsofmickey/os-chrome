@@ -50,7 +50,7 @@ Coupler sets that are documented and buyable:
 
 ## 6. Nobody measured against a target
 
-Every attempt was judged by eye or corrected digitally. None published dye curves or densities next to Kodachrome 64. That is the gap this project can fill: shared formulas plus a measurable reference (data sheet E-88) [R5], now on [Kodachrome 64 reference curves](kodachrome-64-reference.md).
+Every attempt was judged by eye or corrected digitally. None published dye curves or densities next to Kodachrome 64. That is the gap this project can fill: shared formulas plus a measurable reference (data sheet E-88) [R5], now on [Kodachrome 64 reference curves](kodachrome-64-reference.md), with a [compare tool](tools/compare.md) for test results.
 
 ## What's left
 
