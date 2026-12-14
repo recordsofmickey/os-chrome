@@ -14,11 +14,13 @@ Make the remaining silver halide in the top, blue-sensitive layer developable, t
 
 - `[KNOWN]` Printed through the emulsion surface with a blue glass filter. Too much light gives unwanted yellow dye in the magenta layer; too little leaves yellow-layer silver halide unexposed. Optimum intensity must be set and controlled per printer [R4-3].
 - `[KNOWN]` Filter: Fish-Schurman LB3 (nominal 2.2 mm). Dose: **230 µW·s/cm²** [R6].
-- `[KNOWN]` The LB3 filter is no longer available. A 2021 hand process used a 5 mm Schott BG25 instead, at the same 230 µW·s/cm² [R27].
+- `[KNOWN]` Cousins reported that LB3 was no longer available to him in 2021 and used 5 mm SCHOTT BG25 at 230 µW·s/cm² in his Super 8 trial [R27].
+- `[KNOWN]` SCHOTT's BG25 datasheet gives internal transmittance for a 1 mm reference thickness [R31]. It does not give the total transmission of Cousins's 5 mm sample or the original LB3.
+- `[KNOWN]` Kodak's service manual shows a separate heat-absorbing glass in the blue printer [R32, pp. 61–62].
 - `[KNOWN]` The yellow filter layer blocks blue light from the green layer, but not stray blue light entering through the base. Underprinting leaves yellow-layer silver halide that then develops in the magenta developer [R6].
 - `[KNOWN]` Same closed-loop lamp control as the red printer [R6].
 - `[KNOWN]` Yellow developer: 3:00 at 37.8 ±0.06 °C, then wash 2:00 at 38 ±1 °C. Two-part solution; replenishment 44.3 mL/ft² of each part [R4-4] [R4-5].
-- `[SPECULATIVE]` Narrowband blue LED array, around 450 nm, emulsion side only, with baffles against light reaching the base side.
+- `[SPECULATIVE]` Narrowband blue LED array, around 450 nm, emulsion side only, with baffles against light reaching the base side. This is a candidate for testing, not a match to the K-Lab spectrum or dose. Assess it at the film plane and check for yellow dye in the magenta layer.
 - `[SPECULATIVE]` Photodiode feedback, dose tied to line speed.
 
 ## Chemistry
