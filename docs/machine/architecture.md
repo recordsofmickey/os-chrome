@@ -56,9 +56,10 @@ The colour developer tanks are the most sensitive to carry-over. One colour deve
 
 ## Re-exposure stations
 
-- Red: LED array around 650 nm, base side.
-- Blue: LED array around 450 nm, emulsion side, with baffles against light reaching the base side.
-- Both: photodiode feedback and a dose tied to line speed. If the line stops, the LEDs stop.
+- `[SPECULATIVE]` Red: LED array around 650 nm, base side. See the [red station](../stations/03-red-reexposure-cyan.md#re-exposure).
+- `[SPECULATIVE]` Blue: LED array around 450 nm, emulsion side, with baffles against light reaching the base side. See the [blue station](../stations/04-blue-reexposure-yellow.md#re-exposure).
+- `[SPECULATIVE]` Both: photodiode feedback and a dose tied to line speed. If the line stops, the LEDs stop.
+- `[INFERRED]` The candidate peaks and historical doses are not an LED calibration. The lamp, colour filter and separate heat-absorbing glass shape the spectrum that reaches the film [R6] [R32]. Compare spectra at the film plane and test layer selectivity before claiming equivalence.
 
 ## Control system
 
