@@ -34,7 +34,7 @@ Every proposed swap in [safer-chemistry.md](safer-chemistry.md) is an open exper
 
 ## Re-exposure
 
-11. Re-exposure doses are known: red 1000 µW·s/cm² through a Corning 2403 or Fish-Schurman IR15 filter, blue 230 µW·s/cm² through a Fish-Schurman LB3 filter [R6]. Still open: the spectral transmission of those filters with the lamp, and what LED wavelength and dose would be equivalent.
+11. `[KNOWN]` Kodak specifies red 1000 µW·s/cm² with Corning 2403 or Fish-Schurman IR15, and blue 230 µW·s/cm² with Fish-Schurman LB3 [R6]. Reference data exist for Corning 2403, Kopp 2403 and SCHOTT BG25; Kodak also documents separate heat-absorbing glass [R29–R32]. Still open in [issue #11](https://github.com/recordsofmickey/os-chrome/issues/11): transmission data for IR15 and LB3, the spectrum delivered at the film plane by the complete K-Lab optics, and whether an LED setup can match the selective exposure of the film layers.
 12. How much light leaks into the wrong layer, and how much colour contamination does that cause?
 
 ## Machine

@@ -21,9 +21,11 @@ The home recreations share the same simplifications:
 
 Cousins' sequence is effectively the minimal process: see [prior work](prior-work.md#adrian-cousins-2021-r27).
 
-## 3. Kodak's re-exposure doses work as published
+## 3. Cousins reported using Kodak's nominal doses with a different optical setup
 
-Red 1000 µW·s/cm² and blue 230 µW·s/cm², from the K-Lab theory guide [R6], were reproduced in 2021 with filters still on sale: a 5 mm Kopp 2403 (red) and a 5 mm Schott BG25 (blue) [R27]. See stations [03](stations/03-red-reexposure-cyan.md) and [04](stations/04-blue-reexposure-yellow.md).
+`[KNOWN]` In his 2021 Super 8 trial, Cousins reported red 1000 µW·s/cm² through 5 mm Kopp 2403 and blue 230 µW·s/cm² through 5 mm SCHOTT BG25 [R27]. Those are the same numerical doses as in the K-Lab theory guide [R6].
+
+`[INFERRED]` Equal energy per unit area does not show that the spectra or film-layer exposures match. See the [red](stations/03-red-reexposure-cyan.md#re-exposure) and [blue](stations/04-blue-reexposure-yellow.md#re-exposure) stations.
 
 ## 4. Colour is easy, the Kodachrome look isn't
 

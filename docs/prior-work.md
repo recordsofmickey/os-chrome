@@ -48,11 +48,12 @@ Process `[KNOWN]` [R27]:
 | Wash | 6:00 | |
 | Stabiliser | 1:00 | 24 °C |
 
-Re-exposure device `[KNOWN]` [R27]: Arduino-controlled, measures dose in µW·s/cm² and moves the film past lamp and filter at a regulated speed, using Rob Tillaart's open Arduino library. He replaced the Fish-Schurman LB3 blue filter, no longer available, with a Schott BG25.
+Re-exposure device `[KNOWN]` [R27]: Arduino-controlled, measures dose in µW·s/cm² and moves the film past lamp and filter at a regulated speed, using Rob Tillaart's open Arduino library. He reported using 5 mm Kopp 2403 for red and 5 mm SCHOTT BG25 for blue, in place of the LB3 he said was unavailable [R27]. See [manufacturer data and thickness notes](references.md#filter-and-re-exposure-sources).
 
 Why it matters:
 
-- `[KNOWN]` It shows the Kodak doses from the theory guide work as published, with modern filters.
+- `[KNOWN]` Cousins reported using the same numerical doses listed in the K-Lab theory guide in his own optical setup [R6] [R27].
+- `[INFERRED]` The trial does not establish spectral equivalence: equal energy per unit area does not describe the distribution of that energy over wavelengths, and the film layers respond differently to different wavelengths.
 - `[KNOWN]` Another case of white light replacing chemical fogging, see [safer chemistry S7](safer-chemistry.md#s7-white-light-instead-of-chemical-fogging).
 - `[INFERRED]` Room-temperature colour development with longer times works, which makes hand processing simpler.
 - `[SPECULATIVE]` His re-exposure device is a ready answer to [issue #17](https://github.com/recordsofmickey/os-chrome/issues/17). Worth asking whether he'd share the design.
