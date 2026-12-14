@@ -47,6 +47,15 @@ Z-50-11 ("Environmental Information") refers to Kodak J-211 and J-212, now liste
 
 Sections of R4 not yet read: Z-50-1 (safety), Z-50-6 (operating), Z-50-7 (maintenance), Z-50-9 (PPMS), Z-50-10 (physical quality).
 
+## Filter and re-exposure sources
+
+| ID | Source | Type | What it documents |
+|---|---|---|---|
+| R29 | [*Transmission of Corning Colored Filters*, PDF pp. 1–2](https://www.science-info.net/docs/zeiss/Corning-Filters-Transmission-Spectra.pdf#page=2) | Historical manufacturer data, archived scan | Corning 2403 transmission table; use the reference thickness in the scan, not the fitted K-Lab thickness by default |
+| R30 | [Kopp Glass, *Colored Filter Glass*, 2403, PDF p. 82](https://go.koppglass.com/hubfs/Resource_Downloads/Filter_Glass_Spec_Sheets/Filter_Glass_Catalog_2019.pdf#page=82) | Manufacturer datasheet | Kopp 2403 curve and optical specifications; nominal thickness range 1.4–4.6 mm |
+| R31 | [SCHOTT, *Data Sheet: BG25*, pp. 1–2](https://media.schott.com/api/public/content/364001ff35244cc7ba9d9e8654e2f1ad?v=8ff4fc42) | Manufacturer datasheet | Internal transmittance curve and wavelength table at 1 mm reference thickness |
+| R32 | [Kodak AR2044-1, *Adjustments and Replacements for the Kodak K-Lab Processor*, 27 April 1999, pp. 57–64](https://manuals.plus/m/9d816aa23ed11805d15d95af9c39e466ff7734a1d7f01223aca31c4d09e2dbf1.pdf#page=57) | Manufacturer service manual, archived copy | Shows opal glass, heat-absorbing glasses and colour filters as separate parts; does not give a full optical transmission curve |
+
 ## Wanted
 
 - Chemical composition of the K-14M solutions (the manual gives catalogue numbers, not ingredients). Old safety data sheets may list ingredients
