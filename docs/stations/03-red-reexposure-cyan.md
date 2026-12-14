@@ -13,11 +13,13 @@ Make the remaining (undeveloped) silver halide in the bottom, red-sensitive laye
 
 - `[KNOWN]` Printed through the base with a red glass filter. All red-layer silver halide must be exposed without exposing the blue and green layers. Some green-sensitive layers have slight red sensitivity, so red intensity must be accurately controlled [R4-3].
 - `[KNOWN]` Filter: Corning 2403 (nominal 2.5 mm) or Fish-Schurman IR15 (nominal 1.4 mm). Dose: **1000 µW·s/cm²** [R6].
-- `[KNOWN]` A 2021 hand process reached the same 1000 µW·s/cm² through a 5 mm Kopp 2403 filter, with an Arduino-controlled device [R27].
+- `[KNOWN]` In his 2021 Super 8 trial, Adrian Cousins reported using 1000 µW·s/cm² through a 5 mm Kopp 2403 filter [R27].
+- `[KNOWN]` The historical Corning transmission table includes 2403 [R29]. Kopp publishes a separate 2403 curve and lists a nominal thickness range of 1.4–4.6 mm [R30]. Neither source is a measurement of Cousins's 5 mm sample.
+- `[KNOWN]` Kodak's service manual shows opal glass and two heat-absorbing glasses separate from the red colour filter [R32, pp. 57–60, 63–64].
 - `[KNOWN]` Each printer has a lamp, lamphouse and photodetector. An embedded computer measures the delivered exposure and adjusts lamp voltage to hit the setpoint. At power-up the lamps sweep from lowest to highest voltage to build a voltage table [R6].
 - `[KNOWN]` An air squeegee dries the film surface just before the red printer [R6].
 - `[KNOWN]` Cyan developer: 2:00 at 37.8 ±0.06 °C, then wash 2:00 at 38 ±1 °C. Replenishment 92.1 mL/ft² [R4-5].
-- `[SPECULATIVE]` Narrowband red LED array, around 650 nm, across the full film width, on the base side.
+- `[SPECULATIVE]` Narrowband red LED array, around 650 nm, across the full film width, on the base side. This is a candidate for testing, not a match to the K-Lab spectrum or dose. Assess it at the film plane and check for unwanted exposure in the other layers.
 - `[SPECULATIVE]` Photodiode feedback to hold dose constant; dose tied to line speed.
 - `[INFERRED]` Dose must be high enough to fully fog the red layer, while wavelength must stay outside the sensitivity of the other two layers.
 
